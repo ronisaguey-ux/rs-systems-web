@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy — RS Systems</title>
+  <meta name="description" content="How RS Systems handles the little data this site collects: server logs, the Shengcun release list, and the mail account used by the internal assistant." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://rs-systems-web.com/privacy" />
+  <link rel="stylesheet" href="/assets/fonts.css">
+  <link rel="stylesheet" href="/assets/tw-doc.css">
+</head>
+<body class="bg-linen-50 text-ink font-sans antialiased">
+<a class="skip" href="#main" style="position:absolute;left:-9999px">Skip to content</a>
+<style>.skip:focus{left:1rem;top:.5rem;background:#fff;padding:.5rem .75rem;border:1px solid #1b3a5c;z-index:9;position:fixed}</style>
+
+  <header class="border-b border-linen-300 bg-white/70 backdrop-blur">
+    <div class="max-w-3xl mx-auto px-5 sm:px-8 py-4 flex items-center justify-between">
+      <a href="/" class="font-serif text-lg font-semibold tracking-tight">RS Systems</a>
+      <a href="/" class="text-sm font-medium text-marine hover:underline">Back to the site</a>
+    </div>
+  </header>
+
+  <main id="main" class="max-w-3xl mx-auto px-5 sm:px-8 py-12 sm:py-16">
+    <h1 class="font-serif text-3xl sm:text-4xl font-semibold mb-3">Privacy</h1>
+    <p class="text-sm text-ink-soft mb-10">Last updated 17 November 2026</p>
+
+    <div class="space-y-8 text-base text-ink-muted leading-relaxed">
+      <section>
+        <h2 class="font-serif text-xl font-semibold text-ink mb-2">What this site collects</h2>
+        <p>
+          Browsing the site collects nothing beyond what the web server and the CDN in front of it log to
+          serve the request: the address, the time, the page asked for, and the client software string. Those
+          logs are kept to run and protect the site and are not used to build a profile.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="font-serif text-xl font-semibold text-ink mb-2">The Shengcun release list</h2>
+        <p>
+          If you submit your address on
+          <a href="https://alerts.rs-systems-web.com/" class="text-marine hover:underline">alerts.rs-systems-web.com</a>,
+          it is stored with the time of submission and a hashed form of the originating address, and is used for
+          one purpose: telling you when Shengcun ships — releases, the lite edition, and the launch of the hosted
+          edition. Nothing else is sent to that list, and the address is never sold, rented or handed to a third
+          party.
+        </p>
+        <p class="mt-3">
+          To be removed, reply to any message from the list or write to
+          <a href="mailto:business@rs-systems-web.com" class="text-marine hover:underline">business@rs-systems-web.com</a>;
+          removal is immediate and needs no reason.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="font-serif text-xl font-semibold text-ink mb-2">Cookies</h2>
+        <p>
+          The site sets no advertising or analytics cookies. Pages load fonts and Tailwind from their public CDNs,
+          which see the request in the ordinary way.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="font-serif text-xl font-semibold text-ink mb-2">The mail account</h2>
+        <p>
+          RS Systems runs its own internal assistant against its own mailbox, with the owner's authorisation, to
+          answer correspondence written to the business address. Mail is read to reply to it; it is not used to
+          build profiles of correspondents and is not shared.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="font-serif text-xl font-semibold text-ink mb-2">Questions</h2>
+        <p>
+          Anything about this page, or a request to see or delete what the release list holds about you:
+          <a href="mailto:business@rs-systems-web.com" class="text-marine hover:underline">business@rs-systems-web.com</a>.
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="border-t border-linen-300 py-6 mt-10">
+    <div class="max-w-3xl mx-auto px-5 sm:px-8 text-xs text-ink-soft flex flex-wrap gap-x-4 gap-y-2">
+      <span>© RS Systems</span>
+      <a href="/" class="hover:underline">rs-systems-web.com</a>
+      <a href="/alerts" class="hover:underline">Shengcun updates</a>
+    </div>
+  </footer>
+<script defer>
+  // First-party pageview beacon: no cookies, no third party, no identifiers.
+  // It only tells the server that JavaScript ran and which page it ran on.
+  try {
+    var body = JSON.stringify({ p: location.pathname, r: document.referrer || "" });
+    if (navigator.sendBeacon) navigator.sendBeacon("/api/beacon", body);
+    else fetch("/api/beacon", { method: "POST", body: body, keepalive: true });
+  } catch (e) {}
+</script>
+</body>
+</html>

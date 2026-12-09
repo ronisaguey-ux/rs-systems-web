@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shengcun updates — RS Systems</title>
+  <meta name="description" content="Get an email when Shengcun ships a release, when the lite edition is cut under AGPL-3.0, and when the full SaaS edition opens. One list, no other mail." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://rs-systems-web.com/alerts" />
+  <link rel="icon" href="/assets/rs-logo-official-512.png" sizes="512x512" type="image/png" />
+  <link rel="apple-touch-icon" href="/assets/rs-logo-official-512.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Roni Saguey — RS Systems" />
+  <meta property="og:title" content="Shengcun updates — RS Systems" />
+  <meta property="og:description" content="One email when Shengcun ships a release, when the AGPL-3.0 lite edition is cut, and when the SaaS edition opens. No other mail." />
+  <meta property="og:url" content="https://rs-systems-web.com/alerts" />
+  <meta property="og:image" content="https://rs-systems-web.com/assets/og-roni-saguey.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Shengcun updates — RS Systems" />
+  <meta name="twitter:description" content="One email when Shengcun ships a release, when the lite edition is cut, and when the SaaS edition opens." />
+  <meta name="twitter:image" content="https://rs-systems-web.com/assets/og-roni-saguey.png" />
+  <link rel="stylesheet" href="/assets/fonts.css">
+  <link rel="stylesheet" href="/assets/tw-doc.css">
+</head>
+<body class="bg-linen-50 text-ink font-sans antialiased min-h-screen flex flex-col">
+<a class="skip" href="#main" style="position:absolute;left:-9999px">Skip to content</a>
+<style>.skip:focus{left:1rem;top:.5rem;background:#fff;padding:.5rem .75rem;border:1px solid #1b3a5c;z-index:9;position:fixed}</style>
+
+  <header class="border-b border-linen-300 bg-white/70 backdrop-blur">
+    <div class="max-w-3xl mx-auto px-5 sm:px-8 py-4 flex items-center justify-between">
+      <a href="https://rs-systems-web.com/" class="font-serif text-lg font-semibold tracking-tight">RS Systems</a>
+      <a href="https://rs-systems-web.com/#shengcun" class="text-sm font-medium text-marine hover:underline">Back to shengcun</a>
+    </div>
+  </header>
+
+  <main id="main" class="flex-1 max-w-3xl w-full mx-auto px-5 sm:px-8 py-12 sm:py-16">
+    <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-sage-50 text-ink border border-linen-300 mb-6">
+      <span class="w-2 h-2 rounded-full bg-sage mr-1.5"></span>shengcun · release list
+    </span>
+
+    <h1 class="font-serif text-3xl sm:text-4xl font-semibold leading-tight mb-4">
+      Get one email when shengcun ships.
+    </h1>
+    <p class="text-base sm:text-lg text-ink-muted leading-relaxed mb-8">
+      shengcun is an offline security scanner: high-entropy secret detection, AST and taint analysis,
+      container and Kubernetes manifests, CI workflows, supply-chain pins, SARIF 2.1.0 and CycloneDX output,
+      and an authorised pen-test pass — all from the standard library, without opening a socket.
+      A lite edition is being cut under AGPL-3.0; the full edition launches as a SaaS.
+    </p>
+
+    <div class="bg-white rounded-2xl border border-linen-300 p-6 sm:p-8 shadow-sm">
+      <h2 class="font-serif text-xl font-semibold mb-1">Add me to the release list</h2>
+      <p class="text-sm text-ink-muted mb-5">Only news about shengcun: releases, the lite edition, and the day the SaaS opens.</p>
+
+      <form id="alert-form" class="space-y-4" novalidate>
+        <div>
+          <label for="email" class="block text-sm font-semibold mb-1.5">Email address</label>
+          <input id="email" name="email" type="email" required autocomplete="email"
+                 placeholder="you@company.com"
+                 class="w-full px-4 py-3 rounded-xl border border-linen-300 bg-linen-50 text-ink placeholder-ink-soft focus:outline-none focus:ring-2 focus:ring-marine/30 focus:border-marine transition" />
+        </div>
+
+        <label class="flex items-start gap-3 text-sm text-ink-muted leading-relaxed">
+          <input id="consent" name="consent" type="checkbox" required
+                 class="mt-1 w-4 h-4 rounded border-linen-300 text-marine focus:ring-marine/30" />
+          <span>
+            Yes — email me about shengcun updates and releases. I know this is the only list I am joining,
+            that my address is stored for that purpose, and that every email carries a one-click unsubscribe.
+          </span>
+        </label>
+
+        <button type="submit" id="submit"
+                class="w-full sm:w-auto px-7 py-3 rounded-full bg-marine hover:bg-marine-hover text-white text-sm font-semibold transition-all shadow-warm-sm disabled:opacity-60 disabled:cursor-not-allowed">
+          Keep me posted
+        </button>
+
+        <p id="status" class="text-sm hidden" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+
+    <p class="text-xs text-ink-soft mt-6 leading-relaxed">
+      One list, no marketing. Addresses are stored only to send those updates; an unsubscribe link in every
+      message removes you immediately. Questions or removal requests: business@rs-systems-web.com.
+    </p>
+  </main>
+
+  <footer class="border-t border-linen-300 py-6">
+    <div class="max-w-3xl mx-auto px-5 sm:px-8 text-xs text-ink-soft flex flex-wrap gap-x-4 gap-y-2">
+      <span>© RS Systems</span>
+      <a href="https://rs-systems-web.com/" class="hover:underline">rs-systems-web.com</a>
+      <a href="https://github.com/Shengcun-Scanner" class="hover:underline">GitHub</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var form = document.getElementById('alert-form');
+      var status = document.getElementById('status');
+      var button = document.getElementById('submit');
+
+      function say(text, kind) {
+        status.textContent = text;
+        status.className = 'text-sm ' + (kind === 'bad' ? 'text-red-700' : 'text-sage');
+        status.classList.remove('hidden');
+      }
+
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        var email = document.getElementById('email').value.trim();
+        var consent = document.getElementById('consent').checked;
+
+        if (!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(email)) {
+          say('That address does not look complete.', 'bad');
+          return;
+        }
+        if (!consent) {
+          say('Tick the box so I know you want the emails.', 'bad');
+          return;
+        }
+
+        button.disabled = true;
+        say('Adding you…');
+
+        fetch('/api/alerts', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email: email, consent: true, source: 'alerts-page' })
+        }).then(function (r) {
+          return r.json().then(function (body) { return { ok: r.ok, body: body }; });
+        }).then(function (res) {
+          if (!res.ok) {
+            say(res.body && res.body.error ? res.body.error : 'That did not go through — try again.', 'bad');
+            button.disabled = false;
+            return;
+          }
+          form.reset();
+          button.textContent = 'You are on the list';
+          say(res.body.already
+            ? 'You were already on the list — nothing changed.'
+            : 'You are on the list (' + res.body.position + ' so far). One email when shengcun ships.');
+        }).catch(function () {
+          say('Network problem — try again in a moment.', 'bad');
+          button.disabled = false;
+        });
+      });
+    })();
+  </script>
+<script defer>
+  // First-party pageview beacon: no cookies, no third party, no identifiers.
+  // It only tells the server that JavaScript ran and which page it ran on.
+  try {
+    var body = JSON.stringify({ p: location.pathname, r: document.referrer || "" });
+    if (navigator.sendBeacon) navigator.sendBeacon("/api/beacon", body);
+    else fetch("/api/beacon", { method: "POST", body: body, keepalive: true });
+  } catch (e) {}
+</script>
+</body>
+</html>

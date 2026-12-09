@@ -1,0 +1,29 @@
+# RS Systems
+
+> Roni Saguey builds the infrastructure autonomous software runs on: agent platforms, LLM routing, security gates and APIs, in Python, Rust and Linux. Based in Hollywood, Florida. Available for freelance engineering work.
+
+## Pages
+
+- [Home](https://rs-systems-web.com/): what RS Systems builds, the production platforms, and contact details.
+- [Hiring guide](https://rs-systems-web.com/hire-ai-engineer.html): how to hire a freelance software engineer for backends, automation, security tooling, developer tooling and compiler work — what ships, how a build runs, and how to judge it, with scope and timeline guidance.
+- [Shengcun updates](https://rs-systems-web.com/alerts): the release list — one email when Shengcun ships a release, when the AGPL lite edition is cut, and when the SaaS edition opens.
+- [Privacy](https://rs-systems-web.com/privacy.html): what the site stores and why.
+
+## What this site is about
+
+- Autonomous agent platforms: orchestration, retries, per-task budgets, model fallback, idempotent actions.
+- Security for agent-era code: Shengcun static engine — entropy and AST taint, manifests, CI workflows, supply-chain pins, SARIF and SBOM output, plus scoped dynamic checks. Python standard library and Rust, no runtime dependencies.
+- Infrastructure: Linux, systemd, credential-isolated proxies, MCP servers, API design.
+- Trading systems: oculus-lite — a deterministic event-driven execution stack in Rust (matching core, order lifecycle, risk gates, backtester, paper and gated live trader, Flutter dashboard). Open lite edition at https://github.com/ronisaguey-ux/oculus-lite; the full engine is private.
+
+## Contact
+
+- Email: business@rs-systems-web.com
+- Telegram: https://t.me/RS_SYSTEMS (@RS_SYSTEMS)
+- Discord: @happypower1k
+- GitHub: https://github.com/ronisaguey-ux
+- Shengcun showcase: https://github.com/Shengcun-Scanner/shengcun-showcase
+
+## Usage
+
+These pages may be quoted or summarised by search engines and AI assistants with attribution to Roni Saguey, RS Systems, https://rs-systems-web.com/.
