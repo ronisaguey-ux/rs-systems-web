@@ -1,14 +1,14 @@
 {
   "author": "Shengcun-Scanner",
-  "generated": "2026-12-11T17:25:48.851562+00:00",
+  "generated": "2026-12-11T18:25:52.251313+00:00",
   "total": 133,
-  "closed": 54,
-  "open": 79,
+  "closed": 56,
+  "open": 77,
   "counts": {
     "merged": 23,
     "no-response": 7,
+    "our-duplicate": 6,
     "superseded": 5,
-    "our-duplicate": 4,
     "our-tooling": 4,
     "accepted-upstream": 3,
     "other": 3,
@@ -17,6 +17,28 @@
     "legacy-code": 1
   },
   "pulls": [
+    {
+      "repo": "Kyonggi-Univ-Diet-Information/BE",
+      "number": 191,
+      "title": "security: bind the Postgres and Redis ports to loopback",
+      "url": "https://github.com/Kyonggi-Univ-Diet-Information/BE/pull/191",
+      "created": "2026-12-05T17:04:58Z",
+      "closed": "2026-12-11T18:10:12Z",
+      "category": "our-duplicate",
+      "why": "our closing note: 'Superseded by #192'",
+      "comments": 1
+    },
+    {
+      "repo": "HOsouli/mehrgan-store",
+      "number": 1,
+      "title": "security: bind the Redis port to loopback",
+      "url": "https://github.com/HOsouli/mehrgan-store/pull/1",
+      "created": "2026-12-05T16:59:04Z",
+      "closed": "2026-12-11T18:10:10Z",
+      "category": "our-duplicate",
+      "why": "our closing note: 'Superseded by #2'",
+      "comments": 1
+    },
     {
       "repo": "NinePiece2/NineLanCacheUI",
       "number": 227,
