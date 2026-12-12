@@ -20,7 +20,42 @@
   <meta name="twitter:description" content="One email when Shengcun ships a release, when the lite edition is cut, and when the SaaS edition opens." />
   <meta name="twitter:image" content="https://rs-systems-web.com/assets/og-roni-saguey.png" />
   <link rel="stylesheet" href="/assets/fonts.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://rs-systems-web.com/alerts#page",
+        "url": "https://rs-systems-web.com/alerts",
+        "name": "Shengcun updates — RS Systems",
+        "description": "Get an email when Shengcun ships a release, when the lite edition is cut under AGPL-3.0, and when the full SaaS edition opens.",
+        "inLanguage": "en",
+        "dateModified": "2026-12-08",
+        "isPartOf": { "@id": "https://rs-systems-web.com/#website" },
+        "about": { "@id": "https://rs-systems-web.com/#org" },
+        "publisher": { "@id": "https://rs-systems-web.com/#org" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://rs-systems-web.com/alerts#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://rs-systems-web.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Shengcun updates", "item": "https://rs-systems-web.com/alerts" }
+        ]
+      }
+    ]
+  }
+  </script>
   <link rel="stylesheet" href="/assets/tw-doc.css">
+  <!-- Microsoft Clarity — session analytics. Async by design: it never blocks render. -->
+  <script>
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zrpf91lr75");
+  </script>
 </head>
 <body class="bg-linen-50 text-ink font-sans antialiased min-h-screen flex flex-col">
 <a class="skip" href="#main" style="position:absolute;left:-9999px">Skip to content</a>
@@ -52,16 +87,16 @@
       <h2 class="font-serif text-xl font-semibold mb-1">Add me to the release list</h2>
       <p class="text-sm text-ink-muted mb-5">Only news about shengcun: releases, the lite edition, and the day the SaaS opens.</p>
 
-      <form id="alert-form" class="space-y-4" novalidate>
+      <form id="alert-form" class="space-y-4" novalidate data-clarity-mask="true">
         <div>
           <label for="email" class="block text-sm font-semibold mb-1.5">Email address</label>
-          <input id="email" name="email" type="email" required autocomplete="email"
+          <input id="email" name="email" type="email" required autocomplete="email" data-clarity-mask="true"
                  placeholder="you@company.com"
                  class="w-full px-4 py-3 rounded-xl border border-linen-300 bg-linen-50 text-ink placeholder-ink-soft focus:outline-none focus:ring-2 focus:ring-marine/30 focus:border-marine transition" />
         </div>
 
         <label class="flex items-start gap-3 text-sm text-ink-muted leading-relaxed">
-          <input id="consent" name="consent" type="checkbox" required
+          <input id="consent" name="consent" type="checkbox" required data-clarity-mask="true"
                  class="mt-1 w-4 h-4 rounded border-linen-300 text-marine focus:ring-marine/30" />
           <span>
             Yes — email me about shengcun updates and releases. I know this is the only list I am joining,
@@ -81,6 +116,12 @@
     <p class="text-xs text-ink-soft mt-6 leading-relaxed">
       One list, no marketing. Addresses are stored only to send those updates; an unsubscribe link in every
       message removes you immediately. Questions or removal requests: business@rs-systems-web.com.
+    </p>
+    <p class="text-sm text-ink-soft mt-6 leading-relaxed">
+      Hiring for backend, automation, security or compiler work? Read the
+      <a href="/hire-ai-engineer.html" class="text-marine hover:underline">hiring guide</a>, or go back to
+      <a href="/" class="text-marine hover:underline">the work</a>. What this list stores is described on the
+      <a href="/privacy" class="text-marine hover:underline">privacy page</a>.
     </p>
   </main>
 
