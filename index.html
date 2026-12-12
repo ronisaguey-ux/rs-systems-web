@@ -139,7 +139,7 @@
           </h1>
 
           <p class="text-lg sm:text-xl text-ink-muted leading-relaxed max-w-xl font-normal">
-            Software engineer, systems engineer and AI engineer at <strong class="text-ink font-medium">RS Systems</strong> — <strong class="text-ink font-medium">41 public repositories</strong> and <strong class="text-ink font-medium">three production agent platforms</strong>: a defensive OpSec engine (<a href="#shengcun" class="text-marine font-medium underline decoration-linen-300 hover:decoration-marine">Shengcun</a>), autonomous agent orchestration, credential-isolated proxies, APIs, and mission-critical Linux infrastructure. Available for freelance engineering work — see <a href="/hire-ai-engineer.html" class="text-marine font-medium underline decoration-linen-300 hover:decoration-marine">what I build, the pricing and how I work</a>, or <a href="/alerts" class="text-marine font-medium underline decoration-linen-300 hover:decoration-marine">follow Shengcun releases</a>.
+            Systems and AI engineer at <strong class="text-ink font-medium">RS Systems</strong>. I build <strong class="text-ink font-medium">production agent platforms</strong>, APIs and Linux infrastructure — the <a href="#shengcun" class="text-marine font-medium underline decoration-linen-300 hover:decoration-marine">Shengcun</a> OpSec engine, autonomous agent orchestration, and credential-isolated proxies.
           </p>
 
           <div class="pt-2 flex flex-wrap items-center gap-3.5">
@@ -150,6 +150,12 @@
               View GitHub (41 Public Repos)
             </a>
           </div>
+
+          <p class="pt-3 text-sm text-ink-soft">
+            Available for freelance engineering —
+            <a href="/hire-ai-engineer.html" class="text-marine font-medium underline decoration-linen-300 hover:decoration-marine">what I build, the pricing and how I work</a>
+            · <a href="/alerts" class="text-marine font-medium underline decoration-linen-300 hover:decoration-marine">Shengcun release alerts</a>
+          </p>
         </div>
 
         <!-- Official RS Logo Badge -->
@@ -180,9 +186,9 @@
           </p>
         </div>
 
-        <!-- Featured Big Cards: Helpotron & T2B -->
+        <!-- Featured systems: Shengcun, rust-graph & oculus-lite, then the launched products -->
         <div class="space-y-8 mb-14">
-          
+
           <!-- Shengcun Spotlight -->
           <div id="shengcun" class="bg-linen-50 rounded-3xl border border-linen-300 p-7 sm:p-9 hover:shadow-warm-lg transition-all relative overflow-hidden group">
             <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-6 mb-6">
@@ -221,35 +227,48 @@
 
             <h3 class="text-lg font-semibold text-ink mt-6 mb-2">Upstream security pull requests</h3>
             <p class="text-base text-ink-muted leading-relaxed max-w-3xl mb-4">
-              Shengcun is pointed at selected public repositories several times a day. Every finding
-              it can prove becomes a pull request to that project — half engine testing on real code,
-              half giving the fix back upstream. The numbers below cover every pull request the
-              scanner has opened since 14 November 2026 and are generated from GitHub, not typed in.
-              <strong class="text-ink">Merged upstream</strong> is a maintainer taking the fix;
-              <strong class="text-ink">Open</strong> is a review queue, not a trophy, and it also
-              gates how many more we may file. The closes are counted by reason, not hidden — the
-              full breakdown, with the sentence that decided each one, is in the
-              <a class="underline decoration-linen-300 hover:text-ink transition-colors" href="https://github.com/Shengcun-Scanner/shengcun-showcase/blob/main/docs/closed-prs.md">showcase</a>.
+              Every finding it can prove goes upstream as a pull request. The counts below are generated from GitHub:
             </p>
+            <details class="mb-4 max-w-3xl group/desc">
+              <summary class="repo-about inline-flex items-center gap-2 text-sm font-semibold text-marine hover:text-marine-hover">
+                <svg class="chevron w-4 h-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"/></svg>
+                How these numbers are counted
+              </summary>
+              <p class="text-sm text-ink-muted leading-relaxed mt-3">Shengcun is pointed at selected public repositories several times a day. Every finding it can prove becomes a pull request to that project — half engine testing on real code, half giving the fix back upstream. The numbers are generated from GitHub, not typed in: merged upstream means a maintainer took the fix, open is a review queue rather than a trophy (and it gates how many more we may file), and every close is counted by reason, with the deciding sentence in the <a class="underline decoration-linen-300 hover:text-ink transition-colors" href="https://github.com/Shengcun-Scanner/shengcun-showcase/blob/main/docs/closed-prs.md">showcase</a>.</p>
+            </details>
             <!-- PR_STATS:BEGIN -->
-<div class="grid grid-cols-2 sm:grid-cols-3 gap-3.5 mb-6 pb-5 border-b border-linen-200">
-  <div class="bg-white p-3.5 rounded-xl border border-linen-200">
-    <span class="text-xs text-ink-muted block">Merged upstream</span>
-    <span class="text-xl font-semibold text-ink block mt-0.5">18</span>
-  </div>
-  <div class="bg-white p-3.5 rounded-xl border border-linen-200">
-    <span class="text-xs text-ink-muted block">Closed: our mistake</span>
-    <span class="text-xl font-semibold text-ink block mt-0.5">3</span>
-  </div>
-  <div class="bg-white p-3.5 rounded-xl border border-linen-200">
-    <span class="text-xs text-ink-muted block">Open, awaiting review</span>
-    <span class="text-xl font-semibold text-ink block mt-0.5">82</span>
-  </div>
-  <div class="bg-white p-3.5 rounded-xl border border-linen-200 col-span-2 sm:col-span-3">
-    <span class="text-xs text-ink-muted block">Upstream pull requests opened in total</span>
-    <span class="text-xl font-semibold text-ink block mt-0.5">130</span>
-  </div>
-</div>
+<table class="w-full border border-linen-200 rounded-xl overflow-hidden mb-6">
+  <thead class="bg-linen-100">
+    <tr class="text-ink-muted uppercase tracking-wide">
+      <th class="text-left px-4 py-2.5 font-medium">Pull requests opened upstream</th>
+      <th class="px-4 py-2.5 font-medium" style="text-align:right;white-space:nowrap">Count</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="border-t border-linen-200"><td class="px-4 py-2.5 text-ink">Merged upstream</td><td class="px-4 py-2.5 text-ink" style="text-align:right;white-space:nowrap">23</td></tr>
+    <tr class="border-t border-linen-200"><td class="px-4 py-2.5 text-ink">Closed without a merge</td><td class="px-4 py-2.5 text-ink" style="text-align:right;white-space:nowrap">33</td></tr>
+    <tr class="border-t border-linen-200"><td class="px-4 py-2.5 text-ink">Open, awaiting a maintainer</td><td class="px-4 py-2.5 text-ink" style="text-align:right;white-space:nowrap">79</td></tr>
+    <tr class="border-t border-linen-200"><td class="px-4 py-2.5 text-ink font-semibold">Pull requests opened in total</td><td class="px-4 py-2.5 text-ink font-semibold" style="text-align:right;white-space:nowrap">135</td></tr>
+  </tbody>
+</table>
+<p class="text-xs text-ink-muted uppercase tracking-wide mb-2">Closed without a merge, by reason</p>
+<table class="w-full border border-linen-200 rounded-xl overflow-hidden mb-6">
+  <thead class="bg-linen-100">
+    <tr class="text-ink-muted uppercase tracking-wide">
+      <th class="text-left px-4 py-2.5 font-medium">Reason</th>
+      <th class="px-4 py-2.5 font-medium" style="text-align:right;white-space:nowrap">Count</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="border-t border-linen-200"><td class="px-4 py-2.5 text-ink">No maintainer reply</td><td class="px-4 py-2.5 text-ink" style="text-align:right;white-space:nowrap">7</td></tr>
+    <tr class="border-t border-linen-200"><td class="px-4 py-2.5 text-ink">Already fixed upstream</td><td class="px-4 py-2.5 text-ink" style="text-align:right;white-space:nowrap">6</td></tr>
+    <tr class="border-t border-linen-200"><td class="px-4 py-2.5 text-ink">Closed by us: duplicate or bad patch</td><td class="px-4 py-2.5 text-ink" style="text-align:right;white-space:nowrap">10</td></tr>
+    <tr class="border-t border-linen-200"><td class="px-4 py-2.5 text-ink">Taken upstream another way</td><td class="px-4 py-2.5 text-ink" style="text-align:right;white-space:nowrap">3</td></tr>
+    <tr class="border-t border-linen-200"><td class="px-4 py-2.5 text-ink">Declined by a maintainer</td><td class="px-4 py-2.5 text-ink" style="text-align:right;white-space:nowrap">2</td></tr>
+    <tr class="border-t border-linen-200"><td class="px-4 py-2.5 text-ink">Needs private disclosure</td><td class="px-4 py-2.5 text-ink" style="text-align:right;white-space:nowrap">2</td></tr>
+    <tr class="border-t border-linen-200"><td class="px-4 py-2.5 text-ink">Other or retired code</td><td class="px-4 py-2.5 text-ink" style="text-align:right;white-space:nowrap">3</td></tr>
+  </tbody>
+</table>
 <!-- PR_STATS:END -->
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 mb-6 pt-5 border-t border-linen-200">
               <div class="bg-white p-3.5 rounded-xl border border-linen-200">
@@ -284,6 +303,69 @@
             </div>
           </div>
 
+
+          <!-- Flagship pair: rust-graph & oculus-lite -->
+          <div class="grid md:grid-cols-2 gap-6">
+
+            <div class="bg-linen-50 rounded-3xl border border-linen-300 p-7 sm:p-8 flex flex-col justify-between hover:shadow-warm-lg transition-all">
+              <div>
+                <span class="text-xs font-semibold uppercase tracking-widest text-terracotta">Code intelligence</span>
+                <div class="flex items-center space-x-3.5 mt-3 mb-4">
+                  <div class="w-12 h-12 rounded-xl bg-white border border-linen-300 flex items-center justify-center text-marine">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M6 6.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zm12 0a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM12 3.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM12 15.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM8.2 9.9l2.3 1.3M15.8 9.9l-2.3 1.3M12 9v6"/></svg>
+                  </div>
+                  <div>
+                    <h3 class="font-serif text-xl font-semibold text-ink">rust-graph</h3>
+                    <span class="text-xs text-ink-muted">Native Rust Code Graph · In development</span>
+                  </div>
+                </div>
+                  <p class="text-sm text-ink-muted leading-relaxed mt-3">
+                  An in-development native Rust replacement for legacy tree-sitter: one static binary with <strong class="text-ink font-semibold">zero dependencies</strong> that lexes 45 languages and streams symbols, calls, imports and per-function value flow — the parse layer under Shengcun.
+                  </p>
+                  <details class="mt-3 group/desc">
+                    <summary class="repo-about inline-flex items-center gap-2 text-xs font-semibold text-marine hover:text-marine-hover">
+                      <svg class="chevron w-3.5 h-3.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"/></svg>
+                      Read the full description
+                    </summary>
+                    <p class="text-sm text-ink-muted leading-relaxed mt-2">No tree-sitter dependency, no serde, no regex: the SHA-256, the JSON writer and the lexer are in the box. Deterministic to the byte, memory-bounded by spooling to disk, and honest by construction — every edge is marked extracted or inferred, never guessed. The grammar coverage is still filling in; tree-sitter is kept as the fallback until the native parser reaches parity on every language.</p>
+                  </details>
+              </div>
+              <div class="pt-4 mt-5 border-t border-linen-200">
+                <a href="https://github.com/ronisaguey-ux/rust-graph" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline">View on GitHub →</a>
+              </div>
+            </div>
+
+            <div class="bg-linen-50 rounded-3xl border border-linen-300 p-7 sm:p-8 flex flex-col justify-between hover:shadow-warm-lg transition-all">
+              <div>
+                <span class="text-xs font-semibold uppercase tracking-widest text-terracotta">Quantitative trading</span>
+                <div class="flex items-center space-x-3.5 mt-3 mb-4">
+                  <div class="w-12 h-12 rounded-xl bg-white border border-linen-300 flex items-center justify-center text-marine">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 17l4.5-5 3.5 3L15.5 8l5.5 3"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 21h18"/></svg>
+                  </div>
+                  <div>
+                    <h3 class="font-serif text-xl font-semibold text-ink">oculus-lite</h3>
+                    <span class="text-xs text-ink-muted">Quantitative Genetic Algorithm · Rust + Flutter</span>
+                  </div>
+                </div>
+                  <p class="text-sm text-ink-muted leading-relaxed">
+                  A <strong class="text-ink font-semibold">quantitative genetic algorithm</strong> trading system that runs live, paper and backtest from one deterministic core — Rust engine, Flutter dashboard, risk gates and a kill switch.
+                  </p>
+                  <details class="mt-3 group/desc">
+                    <summary class="repo-about inline-flex items-center gap-2 text-xs font-semibold text-marine hover:text-marine-hover">
+                      <svg class="chevron w-3.5 h-3.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"/></svg>
+                      Read the full description
+                    </summary>
+                    <p class="text-sm text-ink-muted leading-relaxed mt-2">The private engine evolves its own strategy parameter set; this edition ships the machinery you can read and run — a deterministic event-driven matching core, strict order lifecycle, risk gates with a kill switch, a bar-by-bar backtester, a paper trader, and a live path that refuses to start without explicit flags and credentials. One core drives all three modes, so a strategy is measured identically in backtest, paper and live.</p>
+                  </details>
+              </div>
+              <div class="pt-4 mt-5 border-t border-linen-200">
+                <a href="https://github.com/ronisaguey-ux/oculus-lite" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline">View on GitHub →</a>
+              </div>
+            </div>
+
+          </div>
+
+          
           <!-- Helpotron Spotlight -->
           <div class="bg-linen-50 rounded-3xl border border-linen-300 p-7 sm:p-9 hover:shadow-warm-lg transition-all relative overflow-hidden group">
             <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-6 mb-6">
@@ -754,71 +836,7 @@
               </a>
             </div>
           </div>
-          <div class="md:col-span-2 pt-4">
-            <span class="text-xs font-semibold uppercase tracking-widest text-terracotta">Systems &amp; developer tooling</span>
-            <h3 class="font-serif text-2xl text-ink font-normal mt-1">Static binaries and local infrastructure</h3>
-          </div>
-          <!-- rust-graph -->
-          <div class="bg-linen-50 rounded-2xl border border-linen-300 p-6 sm:p-7 flex flex-col justify-between hover:shadow-warm-md transition-all">
-            <div>
-              <div class="flex items-center space-x-3.5 mb-4">
-                <div class="w-12 h-12 rounded-xl bg-white border border-linen-300 flex items-center justify-center text-marine">
-                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M6 6.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zm12 0a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM12 3.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM12 15.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM8.2 9.9l2.3 1.3M15.8 9.9l-2.3 1.3M12 9v6"/></svg>
-                </div>
-                <div>
-                  <h3 class="font-serif text-xl font-semibold text-ink">rust-graph</h3>
-                  <span class="text-xs text-ink-muted">45-Language Code Graph</span>
-                </div>
-              </div>
-              <details class="mb-4">
-                <summary class="repo-about inline-flex items-center gap-1.5 text-xs font-semibold text-marine hover:text-marine-hover">
-                  <svg class="chevron w-3.5 h-3.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"/></svg>
-                  Read more
-                </summary>
-                <p class="text-sm text-ink-muted leading-relaxed mt-2">
-                One static Rust binary that maps symbols, calls, imports and value flow across 45 languages with no parser library, no serde and no regex. Deterministic to the byte, memory-bounded, and every edge marked extracted or inferred rather than guessed.
-                </p>
-              </details>
-            </div>
-            <div class="pt-4 border-t border-linen-200">
-              <a href="https://github.com/ronisaguey-ux/rust-graph" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline">
-                View on GitHub →
-              </a>
-            </div>
-          </div>
-          <div class="md:col-span-2 pt-4">
-            <span class="text-xs font-semibold uppercase tracking-widest text-terracotta">Trading &amp; fintech engineering</span>
-            <h3 class="font-serif text-2xl text-ink font-normal mt-1">Market systems, published honestly</h3>
-          </div>
-          <!-- oculus-lite -->
-          <div class="bg-linen-50 rounded-2xl border border-linen-300 p-6 sm:p-7 flex flex-col justify-between hover:shadow-warm-md transition-all">
-            <div>
-              <div class="flex items-center space-x-3.5 mb-4">
-                <div class="w-12 h-12 rounded-xl bg-white border border-linen-300 flex items-center justify-center text-marine">
-                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 17l4.5-5 3.5 3L15.5 8l5.5 3"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 21h18"/></svg>
-                </div>
-                <div>
-                  <h3 class="font-serif text-xl font-semibold text-ink">oculus-lite</h3>
-                  <span class="text-xs text-ink-muted">Execution Stack · Rust + Flutter</span>
-                </div>
-              </div>
-              <details class="mb-4">
-                <summary class="repo-about inline-flex items-center gap-1.5 text-xs font-semibold text-marine hover:text-marine-hover">
-                  <svg class="chevron w-3.5 h-3.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"/></svg>
-                  Read more
-                </summary>
-                <p class="text-sm text-ink-muted leading-relaxed mt-2">
-                Deterministic, event-driven trading system in Rust: price/time matching core, strict order lifecycle, risk gating with a kill switch, a bar-by-bar backtester, a paper trader and a live path that refuses to start without credentials, plus a Flutter dashboard. Fifty hand-tuned parameters, no optimiser. The plumbing is the open part; the signals and tuned parameters stay in the private engine.
-                </p>
-              </details>
-            </div>
-            <div class="pt-4 border-t border-linen-200">
-              <a href="https://github.com/ronisaguey-ux/oculus-lite" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline">
-                View on GitHub →
-              </a>
-            </div>
-          </div>
-
+          
         </div>
 
       </div>
