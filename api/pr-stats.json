@@ -1,9 +1,9 @@
 {
   "author": "Shengcun-Scanner",
-  "generated": "2026-12-13T15:04:05.610668+00:00",
+  "generated": "2026-12-13T16:04:06.926089+00:00",
   "total": 141,
-  "closed": 57,
-  "open": 84,
+  "closed": 58,
+  "open": 83,
   "counts": {
     "merged": 23,
     "no-response": 8,
@@ -12,11 +12,22 @@
     "our-tooling": 4,
     "accepted-upstream": 3,
     "other": 3,
+    "policy": 3,
     "declined": 2,
-    "policy": 2,
     "legacy-code": 1
   },
   "pulls": [
+    {
+      "repo": "chyrp/chyrp",
+      "number": 282,
+      "title": "fix: keep an XML-RPC media upload name inside uploads/",
+      "url": "https://github.com/chyrp/chyrp/pull/282",
+      "created": "2026-12-13T05:37:47Z",
+      "closed": "2026-12-13T15:52:18Z",
+      "category": "policy",
+      "why": "maintainer said: 'private vulnerability reporting'",
+      "comments": 1
+    },
     {
       "repo": "rdnfn/feedback-forensics",
       "number": 99,
