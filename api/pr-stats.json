@@ -1,12 +1,12 @@
 {
   "author": "Shengcun-Scanner",
-  "generated": "2026-12-13T13:04:04.913797+00:00",
+  "generated": "2026-12-13T14:04:06.797927+00:00",
   "total": 141,
-  "closed": 56,
-  "open": 85,
+  "closed": 57,
+  "open": 84,
   "counts": {
     "merged": 23,
-    "no-response": 7,
+    "no-response": 8,
     "our-duplicate": 6,
     "superseded": 5,
     "our-tooling": 4,
@@ -17,6 +17,17 @@
     "legacy-code": 1
   },
   "pulls": [
+    {
+      "repo": "rdnfn/feedback-forensics",
+      "number": 99,
+      "title": "fix: clone the dataset repo without a shell",
+      "url": "https://github.com/rdnfn/feedback-forensics/pull/99",
+      "created": "2026-12-12T01:14:22Z",
+      "closed": "2026-12-13T13:56:27Z",
+      "category": "no-response",
+      "why": "no comment at all",
+      "comments": 0
+    },
     {
       "repo": "Kyonggi-Univ-Diet-Information/BE",
       "number": 191,
