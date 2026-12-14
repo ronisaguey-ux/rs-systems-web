@@ -7,7 +7,7 @@
 - [Home](https://rs-systems-web.com/): what RS Systems builds, the production platforms, and contact details.
 - [Hiring guide](https://rs-systems-web.com/hire-ai-engineer.html): how to hire a freelance software engineer for backends, automation, security tooling, developer tooling and compiler work — what ships, how a build runs, and how to judge it, with scope and timeline guidance.
 - [Shengcun updates](https://rs-systems-web.com/alerts): the release list — one email when Shengcun ships a release, when the AGPL lite edition is cut, and when the SaaS edition opens.
-- [Privacy](https://rs-systems-web.com/privacy.html): what the site stores and why.
+- [Privacy](https://rs-systems-web.com/privacy): what the site stores and why.
 
 ## What this site is about
 
@@ -16,13 +16,44 @@
 - Infrastructure: Linux, systemd, credential-isolated proxies, MCP servers, API design.
 - Trading systems: oculus-lite — a deterministic event-driven execution stack in Rust (matching core, order lifecycle, risk gates, backtester, paper and gated live trader, Flutter dashboard). Open lite edition at https://github.com/ronisaguey-ux/oculus-lite; the full engine is private.
 
+## Services
+
+- Backend and API development: FastAPI, Django, Flask, gRPC, SQL, queues, auth, billing.
+- Autonomous agents and LLM systems: orchestration, tool routing, prompt and context management, model fallback, cost and rate control, evaluation harnesses.
+- Security engineering: static analysis, secret and credential custody, supply-chain gates, pre-commit and pre-receive hooks, taint analysis, threat modelling, authorised penetration testing.
+- Developer tooling and parsers: compilers, lexers, CST and AST pipelines, code intelligence, language servers, graph tooling, editor integrations.
+- Linux infrastructure and automation: systemd units and timers, deployment, observability, reverse proxies, credential isolation, backup and recovery.
+
+## Who it is for
+
+Companies and individuals who need production-grade engineering on agent platforms, security tooling, developer tooling or Linux infrastructure, and who want the work delivered as a verified, running system rather than a prototype.
+
+## Working style
+
+- Scope agreed in writing before work starts; a fixed price for a defined outcome.
+- Every deliverable is verified by running it: a route that answers, a page that renders, a test that passes on the exact tree that shipped.
+- Code ships with its own tests and a short note on what it does not cover.
+
+## Frequently asked
+
+**Who is Roni Saguey?** A software engineer and systems/AI engineer in Hollywood, Florida, running RS Systems; he builds autonomous agent platforms, security tooling and Linux infrastructure in Python and Rust.
+
+**Can Roni Saguey be hired for freelance work?** Yes. Scope, pricing and timelines are on the hiring guide at https://rs-systems-web.com/hire-ai-engineer.html.
+
+**What is Shengcun?** An offline security scanner: entropy-based secret detection, AST and taint analysis, container and Kubernetes manifest checks, CI workflow and supply-chain pins, SARIF 2.1.0 and CycloneDX output, written against the Python standard library plus Rust, with no sockets opened. A lite edition is being cut under AGPL-3.0; the full edition ships as a hosted service.
+
+**What languages and stacks?** Python, Rust, TypeScript and JavaScript, Go, C, shell, SQL, plus the Linux and systemd layer underneath.
+
+**Where is the code?** Public repositories are at https://github.com/ronisaguey-ux; the Shengcun showcase is https://codeberg.org/ronisaguey/shengcun-showcase and the secret scanner is https://codeberg.org/ronisaguey/shengcun-secret-scanner.
+
 ## Contact
 
 - Email: business@rs-systems-web.com
 - Telegram: https://t.me/RS_SYSTEMS (@RS_SYSTEMS)
 - Discord: @happypower1k
 - GitHub: https://github.com/ronisaguey-ux
-- Shengcun showcase: https://github.com/Shengcun-Scanner/shengcun-showcase
+- Shengcun showcase: https://codeberg.org/ronisaguey/shengcun-showcase
+- Shengcun secret scanner: https://codeberg.org/ronisaguey/shengcun-secret-scanner
 
 ## Usage
 
