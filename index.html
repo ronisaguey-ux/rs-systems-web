@@ -74,6 +74,14 @@
     summary.repo-about::marker { content: ""; }
     summary.repo-about .chevron { transition: transform 150ms ease; }
     details[open] summary.repo-about .chevron { transform: rotate(90deg); }
+    /* Utilities index.html uses that the compiled Tailwind sheet lacks. Each
+       mirrors Tailwind's own definition so the markup renders as intended. */
+    .mb-2 { margin-bottom: .5rem; }
+    .mt-4 { margin-top: 1rem; }
+    .mt-5 { margin-top: 1.25rem; }
+    .text-left { text-align: left; }
+    @media (min-width: 640px) { .sm\:p-8 { padding: 2rem; } }
+    @media (min-width: 768px) { .md\:col-span-2 { grid-column: span 2 / span 2; } }
   </style>
   <link rel="stylesheet" href="/assets/fonts.css">
   <link rel="stylesheet" href="/assets/tw-index.css">
