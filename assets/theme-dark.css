@@ -34,6 +34,8 @@ body { background-color: #0B0F14; color: #E6E9EE; }
 .hover\:bg-marine-hover:hover { background-color: #0F5C82 !important; }
 .text-terracotta { color: #E07A4F !important; }
 .bg-sage { background-color: #34A97B !important; }
+.bg-sage-50 { background-color: #12261D !important; }
+.bg-marine-light { background-color: #10222E !important; }
 
 /* Header translucency and warm shadows read as light-theme artefacts */
 .bg-white\/95 { background-color: rgba(17, 22, 29, 0.95) !important; }
