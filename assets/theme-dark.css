@@ -1,0 +1,48 @@
+/* RS Systems dark theme. Loaded after the compiled Tailwind sheet, so these
+   rules win on source order at equal specificity. Palette only - layout untouched. */
+:root { color-scheme: dark; }
+
+html { background-color: #0B0F14; }
+body { background-color: #0B0F14; color: #E6E9EE; }
+::selection { background-color: #1F6FEB; color: #F4F7FB; }
+::-moz-selection { background-color: #1F6FEB; color: #F4F7FB; }
+
+/* Surfaces */
+.bg-white { background-color: #11161D !important; }
+.hover\:bg-white:hover { background-color: #161D26 !important; }
+.bg-linen-50 { background-color: #0F141B !important; }
+.bg-linen-100 { background-color: #0B0F14 !important; }
+.bg-linen-200 { background-color: #1A212B !important; }
+.hover\:bg-linen-50:hover { background-color: #121821 !important; }
+.hover\:bg-linen-100:hover { background-color: #161D26 !important; }
+
+/* Borders */
+.border-linen-200 { border-color: #1E2530 !important; }
+.border-linen-300 { border-color: #232B36 !important; }
+.hover\:border-marine:hover { border-color: #4FB3E8 !important; }
+
+/* Text */
+.text-ink { color: #E6E9EE !important; }
+.text-ink-muted { color: #A7B0BC !important; }
+.text-ink-soft { color: #C3CAD4 !important; }
+.hover\:text-ink:hover { color: #F4F7FB !important; }
+
+/* Accent */
+.text-marine { color: #4FB3E8 !important; }
+.hover\:text-marine:hover { color: #7CC8F2 !important; }
+.bg-marine { background-color: #1779A8 !important; }
+.hover\:bg-marine-hover:hover { background-color: #0F5C82 !important; }
+.text-terracotta { color: #E07A4F !important; }
+.bg-sage { background-color: #34A97B !important; }
+
+/* Header translucency and warm shadows read as light-theme artefacts */
+.bg-white\/95 { background-color: rgba(17, 22, 29, 0.95) !important; }
+.bg-white\/70 { background-color: rgba(17, 22, 29, 0.7) !important; }
+.shadow-warm-sm { box-shadow: 0 1px 2px rgba(0, 0, 0, 0.4) !important; }
+.shadow-warm-md { box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45) !important; }
+.shadow-warm-lg { box-shadow: 0 12px 28px rgba(0, 0, 0, 0.5) !important; }
+.hover\:shadow-warm-md:hover { box-shadow: 0 4px 12px rgba(0, 0, 0, 0.55) !important; }
+.hover\:shadow-warm-lg:hover { box-shadow: 0 12px 28px rgba(0, 0, 0, 0.6) !important; }
+
+/* Images keep their own colour; only the framed logo tiles need a dark bed */
+img { color-scheme: light; }
