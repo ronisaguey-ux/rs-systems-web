@@ -48,6 +48,8 @@
   }
   </script>
   <link rel="stylesheet" href="/assets/tw-doc.css">
+  <link rel="stylesheet" href="/assets/theme-dark.css">
+  <style>.placeholder-ink-soft::placeholder{color:#4c5460;opacity:1}</style>
   <!-- Microsoft Clarity — session analytics. Async by design: it never blocks render. -->
   <script>
     (function(c,l,a,r,i,t,y){
@@ -70,7 +72,7 @@
 
   <main id="main" class="flex-1 max-w-3xl w-full mx-auto px-5 sm:px-8 py-12 sm:py-16">
     <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-sage-50 text-ink border border-linen-300 mb-6">
-      <span class="w-2 h-2 rounded-full bg-sage mr-1.5"></span>shengcun · release list
+      <span class="w-2 h-2 rounded-full bg-sage mr-1.5" aria-hidden="true"></span>shengcun · release list
     </span>
 
     <h1 class="font-serif text-3xl sm:text-4xl font-semibold leading-tight mb-4">
@@ -113,11 +115,11 @@
       </form>
     </div>
 
-    <p class="text-xs text-ink-soft mt-6 leading-relaxed">
+    <p class="text-xs text-ink-muted mt-6 leading-relaxed">
       One list, no marketing. Addresses are stored only to send those updates; an unsubscribe link in every
       message removes you immediately. Questions or removal requests: business@rs-systems-web.com.
     </p>
-    <p class="text-sm text-ink-soft mt-6 leading-relaxed">
+    <p class="text-sm text-ink-muted mt-6 leading-relaxed">
       Hiring for backend, automation, security or compiler work? Read the
       <a href="/hire-ai-engineer.html" class="text-marine hover:underline">hiring guide</a>, or go back to
       <a href="/" class="text-marine hover:underline">the work</a>. What this list stores is described on the
@@ -126,7 +128,7 @@
   </main>
 
   <footer class="border-t border-linen-300 py-6">
-    <div class="max-w-3xl mx-auto px-5 sm:px-8 text-xs text-ink-soft flex flex-wrap gap-x-4 gap-y-2">
+    <div class="max-w-3xl mx-auto px-5 sm:px-8 text-xs text-ink-muted flex flex-wrap gap-x-4 gap-y-2">
       <span>© RS Systems</span>
       <a href="https://rs-systems-web.com/" class="hover:underline">rs-systems-web.com</a>
       <a href="https://codeberg.org/ronisaguey/shengcun-showcase" class="hover:underline">Codeberg</a>
@@ -141,7 +143,7 @@
 
       function say(text, kind) {
         status.textContent = text;
-        status.className = 'text-sm ' + (kind === 'bad' ? 'text-red-700' : 'text-sage');
+        status.className = 'text-sm ' + (kind === 'bad' ? 'text-red-700' : 'text-marine');
         status.classList.remove('hidden');
       }
 
