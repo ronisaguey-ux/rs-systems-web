@@ -576,7 +576,7 @@
             <span class="text-xs font-semibold uppercase tracking-widest text-terracotta">Agent tooling</span>
             <h3 class="font-serif text-2xl text-ink font-normal mt-1">The harness an agent actually runs on</h3>
           </div>
-          <!-- tool-call-compactor -->
+          <!-- tool-call-condom -->
           <div class="bg-linen-50 rounded-2xl border border-linen-300 p-6 sm:p-7 flex flex-col justify-between hover:shadow-warm-md transition-all">
             <div>
               <div class="flex items-center space-x-3.5 mb-4">
@@ -584,7 +584,7 @@
                   <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
                 </div>
                 <div>
-                  <h3 class="font-serif text-xl font-semibold text-ink">tool-call-compactor</h3>
+                  <h3 class="font-serif text-xl font-semibold text-ink">tool-call-condom</h3>
                   <span class="text-xs text-ink-muted">Dynamic Schema Compactor</span>
                 </div>
               </div>
@@ -594,7 +594,7 @@
                   Read more
                 </summary>
                 <p class="text-sm text-ink-muted leading-relaxed mt-2">
-                Compresses bloated MCP JSON schemas into crisp 30–100 word functional definitions with clear titles so models instantly understand tool capabilities without context bloat. Dynamically indexes and retrieves full schemas only when an explicit tool invocation occurs, eliminating schema drift, token exhaustion, and tool hallucinations across 1,100+ tools.
+                Lets agents search and retrieve tool schemas on demand: a searchable index of crisp 30–100 word functional definitions with clear titles, so models understand tool capabilities without context bloat. The full schema is fetched only when a tool is called — eliminating schema drift, token exhaustion, and tool hallucinations across 1,100+ tools.
                 </p>
               </details>
             </div>
@@ -712,6 +712,62 @@
             </div>
             <div class="pt-4 border-t border-linen-200">
               <a href="https://github.com/ronisaguey-ux/wake-condom" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline flex items-center">
+                View on GitHub →
+              </a>
+            </div>
+          </div>
+          <!-- dependency-condom -->
+          <div class="bg-linen-50 rounded-2xl border border-linen-300 p-6 sm:p-7 flex flex-col justify-between hover:shadow-warm-md transition-all">
+            <div>
+              <div class="flex items-center space-x-3.5 mb-4">
+                <div class="w-12 h-12 rounded-xl bg-white border border-linen-300 flex items-center justify-center text-marine">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"/></svg>
+                </div>
+                <div>
+                  <h3 class="font-serif text-xl font-semibold text-ink">dependency-condom</h3>
+                  <span class="text-xs text-ink-muted">AST Dependency Guard</span>
+                </div>
+              </div>
+              <details class="mb-4">
+                <summary class="repo-about inline-flex items-center gap-1.5 text-xs font-semibold text-marine hover:text-marine-hover">
+                  <svg class="chevron w-3.5 h-3.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"/></svg>
+                  Read more
+                </summary>
+                <p class="text-sm text-ink-muted leading-relaxed mt-2">
+                Cached AST dependency graph over configs, units, scripts and web assets in a symlinked hub. Intercepts edits to guarded files before they break a dependant — rust-graph parses, tree-sitter and regex fall back, and dangling references are caught before the change lands.
+                </p>
+              </details>
+            </div>
+            <div class="pt-4 border-t border-linen-200">
+              <a href="https://github.com/ronisaguey-ux/dependency-condom" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline flex items-center">
+                View on GitHub →
+              </a>
+            </div>
+          </div>
+          <!-- history-condom -->
+          <div class="bg-linen-50 rounded-2xl border border-linen-300 p-6 sm:p-7 flex flex-col justify-between hover:shadow-warm-md transition-all">
+            <div>
+              <div class="flex items-center space-x-3.5 mb-4">
+                <div class="w-12 h-12 rounded-xl bg-white border border-linen-300 flex items-center justify-center text-marine">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z"/></svg>
+                </div>
+                <div>
+                  <h3 class="font-serif text-xl font-semibold text-ink">history-condom</h3>
+                  <span class="text-xs text-ink-muted">Agent History Search Vault</span>
+                </div>
+              </div>
+              <details class="mb-4">
+                <summary class="repo-about inline-flex items-center gap-1.5 text-xs font-semibold text-marine hover:text-marine-hover">
+                  <svg class="chevron w-3.5 h-3.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"/></svg>
+                  Read more
+                </summary>
+                <p class="text-sm text-ink-muted leading-relaxed mt-2">
+                Offline semantic-ish search over every OpenCode tool call and Telegram message: SQLite FTS5 with BM25 x recency, redacted on ingest, append-only with comments, exposed as an MCP server. Pure Python stdlib, no API keys, no embeddings.
+                </p>
+              </details>
+            </div>
+            <div class="pt-4 border-t border-linen-200">
+              <a href="https://github.com/ronisaguey-ux/history-condom" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline flex items-center">
                 View on GitHub →
               </a>
             </div>
