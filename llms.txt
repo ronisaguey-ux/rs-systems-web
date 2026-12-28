@@ -1,13 +1,13 @@
-# RS Systems
+# RONI SAGUEY
 
 > Roni Saguey builds the infrastructure autonomous software runs on: agent platforms, LLM routing, security gates and APIs, in Python, Rust and Linux. Based in Hollywood, Florida. Available for freelance engineering work.
 
 ## Pages
 
-- [Home](https://rs-systems-web.com/): what RS Systems builds, the production platforms, and contact details.
-- [Hiring guide](https://rs-systems-web.com/hire-ai-engineer.html): how to hire a freelance software engineer for backends, automation, security tooling, developer tooling and compiler work — what ships, how a build runs, and how to judge it, with scope and timeline guidance.
-- [Shengcun updates](https://rs-systems-web.com/alerts): the release list — one email when Shengcun ships a release, when the AGPL lite edition is cut, and when the SaaS edition opens.
-- [Privacy](https://rs-systems-web.com/privacy): what the site stores and why.
+- [Home](https://saguey.org/): what Roni Saguey builds, the production platforms, and contact details.
+- [Hiring guide](https://saguey.org/hire-ai-engineer.html): how to hire a freelance software engineer for backends, automation, security tooling, developer tooling and compiler work — what ships, how a build runs, and how to judge it, with scope and timeline guidance.
+- [Shengcun updates](https://saguey.org/alerts): the release list — one email when Shengcun ships a release, when the AGPL lite edition is cut, and when the SaaS edition opens.
+- [Privacy](https://saguey.org/privacy): what the site stores and why.
 
 ## What this site is about
 
@@ -36,9 +36,9 @@ Companies and individuals who need production-grade engineering on agent platfor
 
 ## Frequently asked
 
-**Who is Roni Saguey?** A software engineer and systems/AI engineer in Hollywood, Florida, running RS Systems; he builds autonomous agent platforms, security tooling and Linux infrastructure in Python and Rust.
+**Who is Roni Saguey?** A software engineer and systems/AI engineer in Hollywood, Florida, based in Hollywood, Florida; he builds autonomous agent platforms, security tooling and Linux infrastructure in Python and Rust.
 
-**Can Roni Saguey be hired for freelance work?** Yes. Scope, pricing and timelines are on the hiring guide at https://rs-systems-web.com/hire-ai-engineer.html.
+**Can Roni Saguey be hired for freelance work?** Yes. Scope, pricing and timelines are on the hiring guide at https://saguey.org/hire-ai-engineer.html.
 
 **What is Shengcun?** An offline security scanner: entropy-based secret detection, AST and taint analysis, container and Kubernetes manifest checks, CI workflow and supply-chain pins, SARIF 2.1.0 and CycloneDX output, written against the Python standard library plus Rust, with no sockets opened. A lite edition is being cut under AGPL-3.0; the full edition ships as a hosted service.
 
@@ -48,8 +48,8 @@ Companies and individuals who need production-grade engineering on agent platfor
 
 ## Contact
 
-- Email: business@rs-systems-web.com
-- Telegram: https://t.me/RS_SYSTEMS (@RS_SYSTEMS)
+- Email: contact@saguey.org
+- Telegram: https://t.me/RS_SYSTEMS
 - Discord: @happypower1k
 - GitHub: https://github.com/ronisaguey-ux
 - Shengcun showcase: https://codeberg.org/ronisaguey/shengcun-showcase
@@ -57,4 +57,4 @@ Companies and individuals who need production-grade engineering on agent platfor
 
 ## Usage
 
-These pages may be quoted or summarised by search engines and AI assistants with attribution to Roni Saguey, RS Systems, https://rs-systems-web.com/.
+These pages may be quoted or summarised by search engines and AI assistants with attribution to Roni Saguey, https://saguey.org/.
