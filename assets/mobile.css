@@ -1,0 +1,32 @@
+/* Mobile refinements for saguey.org (<= 639px). */
+@media (max-width: 639px) {
+  header .h-20 { height: 4rem !important; }
+  header img { width: 2rem !important; height: 2rem !important; }
+  header .text-xl { font-size: 1.1rem !important; }
+  header .text-xs { font-size: .65rem !important; }
+  header a[href^="mailto:"] { padding: .5rem .9rem !important; font-size: .78rem !important; }
+
+  main > section:first-child { padding-top: 1.75rem !important; padding-bottom: 2rem !important; }
+  main > section:first-child .gap-10 { gap: 1.4rem !important; }
+  main > section:first-child img.w-56 { width: 7.5rem !important; height: 7.5rem !important; padding: .35rem !important; border-radius: 1.25rem !important; }
+  main > section:first-child h1 { font-size: 2.1rem !important; line-height: 1.18 !important; }
+  main > section:first-child p { font-size: 1rem !important; line-height: 1.6 !important; }
+  main > section:first-child .md\:col-span-8 { text-align: center; }
+  main > section:first-child .pt-2 { justify-content: center; row-gap: .6rem; }
+  main > section:first-child .pt-2 a:first-child { padding: .65rem 1.5rem !important; font-size: .9rem !important; }
+
+  section.py-20, section.py-16 { padding-top: 2.25rem !important; padding-bottom: 2.25rem !important; }
+  #content .mb-12 { margin-bottom: 1.75rem !important; }
+  #content .rounded-3xl { padding: 1.35rem !important; border-radius: 1.25rem !important; }
+  #content .rounded-2xl { padding: 1.15rem !important; }
+  #content .rounded-3xl h3, #content .rounded-2xl h3 { font-size: 1.35rem !important; }
+  #content .rounded-3xl a[href="/alerts"] { width: 100%; padding: .8rem 1.15rem !important; font-size: .85rem !important; }
+
+  article h2 { font-size: 1.5rem !important; line-height: 1.25 !important; }
+  article p { font-size: .98rem !important; line-height: 1.65 !important; }
+
+  footer { padding-top: 1.5rem !important; padding-bottom: 1.5rem !important; }
+  footer .text-\[10px\] { font-size: .72rem !important; line-height: 1.55 !important; }
+  footer .flex-col { gap: .8rem !important; }
+  footer .gap-4 { flex-wrap: wrap; justify-content: center; row-gap: .4rem; }
+}
