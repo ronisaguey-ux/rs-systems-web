@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Writing | Roni Saguey</title>
+  <meta name="description" content="Notes by Roni Saguey on agent security: credential-isolating vaults, tool schema compaction, and pre-push gates for AI-generated code." />
+  <meta name="author" content="Roni Saguey" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://saguey.org/writing" />
+  <link rel="icon" href="/assets/rs-logo-official-512.png" sizes="512x512" type="image/png" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Roni Saguey" />
+  <meta property="og:title" content="Writing | Roni Saguey" />
+  <meta property="og:description" content="Notes on agent security, tool context and push-time gates." />
+  <meta property="og:url" content="https://saguey.org/writing" />
+  <meta property="og:image" content="https://saguey.org/assets/og-roni-saguey.png" />
+  <style>
+    ::selection { background-color: #1F6FEB; color: #0B0F14; }
+    html { background-color: #0B0F14; }
+    .mb-2 { margin-bottom: .5rem; }
+    .mt-4 { margin-top: 1rem; }
+    .mt-5 { margin-top: 1.25rem; }
+    .text-left { text-align: left; }
+    @media (min-width: 640px) { .sm\\:p-8 { padding: 2rem; } }
+  </style>
+  <link rel="stylesheet" href="/assets/fonts.css">
+  <link rel="stylesheet" href="/assets/tw-index.css">
+  <link rel="stylesheet" href="/assets/theme-dark.css">
+</head>
+<body class="bg-linen-100 text-ink font-sans antialiased min-h-screen flex flex-col selection:bg-marine-light selection:text-marine">
+
+  <a href="#content" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:bg-white focus:text-marine focus:px-4 focus:py-2 focus:rounded-full focus:border focus:border-marine focus:shadow-warm-md">Skip to content</a>
+
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-linen-300">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="/" class="flex items-center space-x-3 group">
+          <img src="/assets/rs-logo-official-512.png" alt="Roni Saguey" class="w-10 h-10 rounded-full object-cover border border-linen-300 shadow-warm-sm">
+          <div>
+            <span class="font-serif font-semibold text-xl text-ink block leading-none">Roni Saguey</span>
+            <span class="text-xs font-sans text-ink-muted block mt-1">Lead Systems &amp; AI Engineer</span>
+          </div>
+        </a>
+        <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-ink-soft">
+          <a href="/#content" class="hover:text-marine transition-colors">Work</a>
+          <a href="/writing" class="text-ink font-semibold">Writing</a>
+          <a href="/hire-ai-engineer.html" class="hover:text-marine transition-colors">Hiring guide</a>
+        </nav>
+        <div class="flex items-center space-x-3">
+          <a href="https://github.com/ronisaguey-ux" target="_blank" rel="noopener noreferrer" class="hidden sm:flex text-sm text-ink-soft hover:text-ink font-medium">GitHub</a>
+          <a href="mailto:contact@saguey.org" class="px-5 py-2.5 rounded-full bg-marine hover:bg-marine-hover text-white text-sm font-semibold transition-all shadow-warm-sm">Contact Me</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="content" class="flex-grow py-16 sm:py-20 max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
+    <div>
+      <h1 class="font-serif text-4xl sm:text-5xl text-ink font-normal tracking-tight">Writing</h1>
+      <p class="text-lg text-ink-muted leading-relaxed mt-4">Short engineering notes on the problems behind the tools on this site: keeping credentials away from agents, keeping tool context small, and keeping secrets out of git history.</p>
+    </div>
+
+    <article id="credential-vault" class="space-y-4">
+      <h2 class="font-serif text-2xl sm:text-3xl text-ink font-semibold">What a credential-isolating vault actually prevents</h2>
+      <p class="text-base text-ink-muted leading-relaxed">An AI agent that can run shell commands will eventually read every environment variable it can reach. Once a real API key is in that environment, the key is one prompt injection away from being printed, committed or sent to an unintended host. Reading your keys out of the environment is not enough; the agent has to be structurally unable to hold the real value.</p>
+      <p class="text-base text-ink-muted leading-relaxed">The design I use in <strong class="text-ink font-semibold">secret-condom</strong> gives the agent a dummy token and nothing else. The dummy looks like a credential so existing SDKs accept it, but it is worthless outside the loopback proxy on the same machine. The agent sends requests to that proxy, and the proxy swaps the dummy for the real secret on the way out.</p>
+      <p class="text-base text-ink-muted leading-relaxed">Three details make the boundary real. First, the vault is encrypted at rest with AES-GCM, and the key is derived with Argon2id from a passphrase the agent does not have. Second, every request is checked against a per-request host allowlist, so a stolen dummy still cannot be replayed to an attacker's server. Third, the proxy logs what was sent where, which turns a silent leak into an auditable event.</p>
+      <p class="text-base text-ink-muted leading-relaxed">The useful question to ask of any agent setup is simple: if the model prints its entire environment right now, what does an attacker get? If the answer includes a real key, the isolation is missing. If it includes a dummy that only works through a local, host-checked proxy, the boundary is doing its job.</p>
+    </article>
+
+    <article id="tool-context" class="space-y-4">
+      <h2 class="font-serif text-2xl sm:text-3xl text-ink font-semibold">Why tool schemas eat your context, and how to compact them</h2>
+      <p class="text-base text-ink-muted leading-relaxed">Every tool you connect to an agent ships its full JSON schema in the system prompt. A large MCP setup with dozens of servers can add tens of thousands of tokens before the user has typed a single word. That cost is paid on every turn, it crowds out the actual task, and past a point it makes models worse at choosing the right tool.</p>
+      <p class="text-base text-ink-muted leading-relaxed"><strong class="text-ink font-semibold">tool-call-compactor</strong> splits the problem in two. Instead of injecting every schema up front, the agent sees a compact index: a title and a 30 to 100 word description of what each tool does. When it decides it needs one, it fetches the full schema on demand and calls the tool. The schema appears only in the turn where it is used.</p>
+      <p class="text-base text-ink-muted leading-relaxed">Two benefits follow. Context stays small enough to leave room for code and data, and stale schemas stop drifting away from the real tools. In practice this is the difference between an agent that can hold a dozen servers comfortably and one that runs out of room before it starts work.</p>
+      <p class="text-base text-ink-muted leading-relaxed">The same idea applies to tool output. Logs, test runs and diffs are repetitive by nature. Compressing them at write time, before they enter the conversation, protects the provider prefix cache and keeps later turns cheap. Cost control for agents is mostly a context-layout problem, not a model-selection problem.</p>
+    </article>
+
+    <article id="pre-push-gate" class="space-y-4">
+      <h2 class="font-serif text-2xl sm:text-3xl text-ink font-semibold">A pre-push gate for code written at agent speed</h2>
+      <p class="text-base text-ink-muted leading-relaxed">Code review catches design mistakes. It is a poor place to catch a live API key, a 4,000-line commit, or a merge that deletes someone else's work, because by the time a reviewer looks, the commit already exists on a remote. Agents make this worse: they push often and quickly, and a mistake repeats at the same speed.</p>
+      <p class="text-base text-ink-muted leading-relaxed"><strong class="text-ink font-semibold">commit-condom</strong> runs as a Git pre-push hook backed by a local policy server. Before a push leaves the machine it checks four things: the commit message follows convention, the change fits a size budget, no secret or credential pattern appears in the diff, and the target repository and branch match what the policy allows.</p>
+      <p class="text-base text-ink-muted leading-relaxed">What makes the gate useful is that it fails closed. A push that trips a check does not leave partial state behind; the commits stay local, the message explains which rule fired, and the fix is to split the change or remove the leaked value. Over time the rule list becomes a record of the mistakes that actually happened, which is more honest than a generic checklist.</p>
+      <p class="text-base text-ink-muted leading-relaxed">The general principle is worth stealing even without this tool: put the boundary where the irreversible action happens. Reading files, running tests and editing code are cheap to undo. Publishing is not, so that is where the checks belong.</p>
+    </article>
+
+    <p class="text-sm text-ink-muted">More notes will land here as the tools mature. If you want a hand applying any of this to your own stack, email <a href="mailto:contact@saguey.org" class="text-marine font-medium underline decoration-linen-300 hover:decoration-marine">contact@saguey.org</a>.</p>
+  </main>
+
+  <footer class="bg-linen-200 border-t border-linen-300 py-8 text-xs text-ink-muted">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center space-x-2">
+        <span class="font-serif font-semibold text-ink">Roni Saguey</span>
+      </div>
+      <div>
+        <span class="text-[10px] leading-relaxed text-ink-subtle">Roni Saguey, software engineer and AI systems engineer, freelance developer in Hollywood, Florida<br>For commercial purposes that require 18+ age, this entity is legally operated by Tomer Saguey.</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="/" class="hover:text-ink transition-colors">Home</a>
+        <a href="/writing" class="hover:text-ink transition-colors">Writing</a>
+        <a href="/privacy" class="hover:text-ink transition-colors">Privacy</a>
+        <a href="/alerts" class="hover:text-ink transition-colors">Alerts</a>
+        <span>© 2026 All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -122,6 +122,7 @@
         <!-- Nav -->
         <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-ink-soft">
           <a href="#content" class="hover:text-marine transition-colors">Work</a>
+          <a href="/writing" class="hover:text-marine transition-colors">Writing</a>
           <a href="#contact" class="hover:text-marine transition-colors">Contact</a>
           <a href="/hire-ai-engineer.html" class="hover:text-marine transition-colors">Hiring guide</a>
         </nav>
@@ -155,7 +156,7 @@
           </h1>
 
           <p class="text-lg sm:text-xl text-ink-muted leading-relaxed max-w-xl font-normal">
-            Security tooling and agent infrastructure: the <a href="#shengcun" class="text-marine font-medium underline decoration-linen-300 hover:decoration-marine">Shengcun</a> OpSec engine, LLM routing and context compression, agent memory, and the condom stack that guards every boundary an agent touches.
+            I build security tooling and infrastructure for AI agents: the <a href="#shengcun" class="text-marine font-medium underline decoration-linen-300 hover:decoration-marine">Shengcun</a> scanner, LLM routing and context compression, agent memory, and the boundary tools that keep credentials, commits and context under control.
           </p>
 
           <div class="pt-2 flex flex-wrap items-center gap-3 text-sm">
@@ -234,7 +235,7 @@
                 Read the full description
               </summary>
               <p class="text-base text-ink-muted leading-relaxed mt-3">
-              Shengcun is a project in development, and this is its public showcase. A lite edition is being cut for release under AGPL-3.0 and will be available shortly; the full edition will launch as a proprietary SaaS. The engine is a pure standard-library scanner that reads a repository the way an attacker would — high-entropy secret detection, AST and taint analysis, container and Kubernetes manifests, CI workflows, supply-chain pins, model weights and the new agent and MCP surfaces — and writes SARIF 2.1.0 or a CycloneDX SBOM without opening a socket. It also pen-tests the other direction: on a target you are authorised to test it enumerates the forms a live page publishes, replays them with marker payloads and judges reflected XSS, encoded reflection, error leakage and potential blind SQLi, plus EASM surface discovery and an authorised port scan with banners — every outbound request scope-checked, rate-limited and non-destructive.
+              Shengcun is a project in development, and this is its public showcase. A lite edition is being cut for release under AGPL-3.0 and will be available shortly; the full edition will launch as a proprietary SaaS. The engine is a pure standard-library scanner that audits a repository the way a security reviewer would — high-entropy secret detection, AST and taint analysis, container and Kubernetes manifests, CI workflows, supply-chain pins, model weights and the new agent and MCP surfaces — and writes SARIF 2.1.0 or a CycloneDX SBOM without opening a socket. It also pen-tests the other direction: on a target you are authorised to test it enumerates the forms a live page publishes, replays them with marker payloads and judges reflected XSS, encoded reflection, error leakage and potential blind SQLi, plus EASM surface discovery and an authorised port scan with banners — every outbound request scope-checked, rate-limited and non-destructive.
               </p>
             </details>
 
@@ -879,6 +880,13 @@
 
       </div>
     </section>
+    <section id="writing" class="py-16 bg-white border-t border-linen-300">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="font-serif text-3xl sm:text-4xl text-ink font-normal tracking-tight">Writing</h2>
+        <p class="text-base text-ink-muted mt-3 max-w-2xl leading-relaxed">Notes on the engineering behind these tools: <a href="/writing#credential-vault" class="text-marine font-medium underline decoration-linen-300 hover:decoration-marine">what a credential-isolating vault prevents</a>, <a href="/writing#tool-context" class="text-marine font-medium underline decoration-linen-300 hover:decoration-marine">why tool schemas eat your context</a>, and <a href="/writing#pre-push-gate" class="text-marine font-medium underline decoration-linen-300 hover:decoration-marine">a pre-push gate for agent-speed code</a>. <a href="/writing" class="text-marine font-semibold">Read all writing</a>.</p>
+      </div>
+    </section>
+
     <section id="contact" class="py-20 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="max-w-xl mx-auto text-center space-y-4">
         <h2 class="font-serif text-3xl sm:text-4xl text-ink font-normal tracking-tight">
@@ -908,6 +916,7 @@
         <span class="text-[10px] leading-relaxed text-ink-subtle">Roni Saguey, software engineer and AI systems engineer, freelance developer in Hollywood, Florida<br>For commercial purposes that require 18+ age, this entity is legally operated by Tomer Saguey.</span>
       </div>
       <div class="flex items-center gap-4">
+        <a href="/writing" class="hover:text-ink transition-colors">Writing</a>
         <a href="/hire-ai-engineer.html" class="hover:text-ink transition-colors">Hiring guide</a>
         <a href="/privacy" class="hover:text-ink transition-colors">Privacy</a>
         <a href="/alerts" class="hover:text-ink transition-colors">Alerts</a>
