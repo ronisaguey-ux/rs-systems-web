@@ -1,4 +1,4 @@
-/* RS Systems dark theme. Loaded after the compiled Tailwind sheet, so these
+/* Roni Saguey dark theme. Loaded after the compiled Tailwind sheet, so these
    rules win on source order at equal specificity. Palette only - layout untouched. */
 :root { color-scheme: dark; }
 
