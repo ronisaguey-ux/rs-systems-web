@@ -7,6 +7,7 @@
 - [Home](https://saguey.org/): what Roni Saguey builds, the production platforms, and contact details.
 - [Hiring guide](https://saguey.org/hire-ai-engineer.html): how to hire a freelance software engineer for backends, automation, security tooling, developer tooling and compiler work — what ships, how a build runs, and how to judge it, with scope and timeline guidance.
 - [Shengcun updates](https://saguey.org/alerts): the release list — one email when Shengcun ships a release, when the AGPL lite edition is cut, and when the SaaS edition opens.
+- [Writing](https://saguey.org/writing): notes on credential-isolating vaults, tool schema compaction and pre-push gates for agent-written code.
 - [Privacy](https://saguey.org/privacy): what the site stores and why.
 
 ## What this site is about
