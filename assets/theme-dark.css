@@ -23,8 +23,9 @@ body { background-color: #0B0F14; color: #E6E9EE; }
 
 /* Text */
 .text-ink { color: #E6E9EE !important; }
-.text-ink-muted { color: #A7B0BC !important; }
-.text-ink-soft { color: #C3CAD4 !important; }
+.text-ink-muted { color: #D4D4D8 !important; }
+.text-ink-soft { color: #D9DEE5 !important; }
+.text-ink-subtle { color: #C9D0D9 !important; }
 .hover\:text-ink:hover { color: #F4F7FB !important; }
 
 /* Accent */
