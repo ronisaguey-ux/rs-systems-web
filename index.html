@@ -74,12 +74,6 @@
   <style>
     ::selection { background-color: #1F6FEB; color: #0B0F14; }
     html { background-color: #0B0F14; }
-    /* A project's long description is folded away until it is asked for. */
-    summary.repo-about { list-style: none; }
-    summary.repo-about::-webkit-details-marker { display: none; }
-    summary.repo-about::marker { content: ""; }
-    summary.repo-about .chevron { transition: transform 150ms ease; }
-    details[open] summary.repo-about .chevron { transform: rotate(90deg); }
     /* Utilities index.html uses that the compiled Tailwind sheet lacks. Each
        mirrors Tailwind's own definition so the markup renders as intended. */
     .mb-2 { margin-bottom: .5rem; }
@@ -103,14 +97,11 @@
   </script>
 </head>
 <body class="bg-linen-100 text-ink font-sans antialiased min-h-screen flex flex-col selection:bg-marine-light selection:text-marine">
-
   <a href="#content" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:bg-white focus:text-marine focus:px-4 focus:py-2 focus:rounded-full focus:border focus:border-marine focus:shadow-warm-md">Skip to content</a>
-
   <!-- Simple Header -->
   <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-linen-300">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-20">
-        
         <!-- Brand -->
         <a href="#" class="flex items-center space-x-3 group">
           <img src="/assets/rs-logo-official-512.png" alt="Roni Saguey" class="w-10 h-10 rounded-full object-cover border border-linen-300 shadow-warm-sm">
@@ -119,7 +110,6 @@
             <span class="text-xs font-sans text-ink-muted block mt-1">Lead Systems & AI Engineer</span>
           </div>
         </a>
-
         <!-- Nav -->
         <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-ink-soft">
           <a href="#content" class="hover:text-marine transition-colors">Work</a>
@@ -127,7 +117,6 @@
           <a href="#contact" class="hover:text-marine transition-colors">Contact</a>
           <a href="/hire-ai-engineer.html" class="hover:text-marine transition-colors">Hiring guide</a>
         </nav>
-
         <!-- CTA -->
         <div class="flex items-center space-x-3">
           <a href="https://github.com/ronisaguey-ux" target="_blank" rel="noopener noreferrer" class="hidden sm:flex text-sm text-ink-soft hover:text-ink font-medium">
@@ -137,29 +126,22 @@
             Contact Me
           </a>
         </div>
-
       </div>
     </div>
   </header>
-
   <main class="flex-grow">
-
     <!-- Simple, Elegant Hero for Roni -->
     <section class="py-16 sm:py-24 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 md:grid-cols-12 gap-10 items-center">
-        
         <!-- Bio text -->
         <div class="md:col-span-8 space-y-6 order-2 md:order-1">
-          
           <h1 class="font-serif text-4xl sm:text-6xl text-ink font-normal leading-[1.15] tracking-tight">
             Hi, I’m Roni Saguey. <br>
             <span class="text-marine">I build the platforms AI agents run inside.</span>
           </h1>
-
           <p class="text-lg sm:text-xl text-ink-muted leading-relaxed max-w-xl font-normal">
             I build security tooling and infrastructure for AI agents: the <a href="#shengcun" class="text-marine font-medium underline decoration-linen-300 hover:decoration-marine">Shengcun</a> scanner, LLM routing and context compression, agent memory, and the boundary tools that keep credentials, commits and context under control.
           </p>
-
           <div class="pt-2 flex flex-wrap items-center gap-3 text-sm">
             <a href="mailto:contact@saguey.org" class="px-7 py-3 rounded-full bg-marine hover:bg-marine-hover text-white font-semibold transition-all shadow-warm-sm">
               Get in Touch
@@ -169,7 +151,6 @@
             <a href="/alerts" class="text-marine font-medium underline decoration-linen-300 hover:decoration-marine">Shengcun release alerts</a>
           </div>
         </div>
-
         <!-- Official RS Logo Badge -->
         <div class="md:col-span-4 order-1 md:order-2 flex justify-center">
           <div class="relative">
@@ -180,14 +161,11 @@
             </div>
           </div>
         </div>
-
       </div>
     </section>
-
     <!-- Selected Work (Flagship Showcase & Grid) -->
     <section id="content" class="py-20 bg-white border-y border-linen-300">
       <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-        
         <div class="mb-12">
           <h2 class="font-serif text-3xl sm:text-4xl text-ink font-normal mt-2 tracking-tight">
             Core Production Systems
@@ -196,28 +174,25 @@
             Production agent platforms, autonomous revenue pipelines, hardened Linux.
           </p>
         </div>
-
         <!-- Featured systems: Shengcun, rust-graph & oculus-lite, then the launched products -->
         <div class="space-y-8 mb-14">
-
           <!-- Shengcun Spotlight -->
           <div id="shengcun" class="bg-linen-50 rounded-3xl border border-linen-300 p-7 sm:p-9 hover:shadow-warm-lg transition-all relative overflow-hidden group">
             <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-6 mb-6">
               <div class="flex items-start space-x-4 sm:space-x-5">
-                <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-white border-2 border-linen-300 shadow-warm-sm flex items-center justify-center flex-shrink-0 overflow-hidden">
+                <div class="w-16 h-16 sm:w-20 sm:h-20 flex items-center justify-center flex-shrink-0 overflow-hidden">
                   <img src="/assets/shengcun-logo.svg" alt="Shengcun" width="80" height="80" class="w-full h-full object-cover" loading="lazy">
                 </div>
                 <div>
                   <div class="flex flex-wrap items-center gap-2.5 mb-1.5">
                     <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-ink">Shengcun</h3>
-                    <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-sage-50 text-ink border border-linen-300">
+                    <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-ink">
                       <span class="w-2 h-2 rounded-full bg-sage mr-1.5"></span>In development, public showcase
                     </span>
                   </div>
                   <span class="text-sm font-medium text-marine block">Offline security scanner, two editions coming</span>
                 </div>
               </div>
-
               <div class="flex flex-wrap items-center gap-3">
                 <a href="https://codeberg.org/ronisaguey/shengcun-showcase/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full bg-white hover:bg-linen-100 border border-linen-300 text-ink text-xs sm:text-sm font-semibold transition-all shadow-warm-sm flex items-center gap-1.5">
                   <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm0 3.5a6.5 6.5 0 11-6.42 7.55l4.6 3.66L12 18.5V5.5zm0 2.4v8.2L8.4 12.2 12 7.9z"/></svg>
@@ -229,36 +204,18 @@
                 </a>
               </div>
             </div>
-
-            <details class="mb-6 max-w-3xl group/desc">
-              <summary class="repo-about inline-flex items-center gap-2 text-sm font-semibold text-marine hover:text-marine-hover">
-                <svg class="chevron w-4 h-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"/></svg>
-                Read the full description
-              </summary>
               <p class="text-base text-ink-muted leading-relaxed mt-3">
               Shengcun is a project in development, and this is its public showcase. A lite edition is being cut for release under AGPL-3.0 and will be available shortly; the full edition will launch as a proprietary SaaS. The engine is a pure standard-library scanner that audits a repository the way a security reviewer would — high-entropy secret detection, AST and taint analysis, container and Kubernetes manifests, CI workflows, supply-chain pins, model weights and the new agent and MCP surfaces — and writes SARIF 2.1.0 or a CycloneDX SBOM without opening a socket. It also pen-tests the other direction: on a target you are authorised to test it enumerates the forms a live page publishes, replays them with marker payloads and judges reflected XSS, encoded reflection, error leakage and potential blind SQLi, plus EASM surface discovery and an authorised port scan with banners — every outbound request scope-checked, rate-limited and non-destructive.
               </p>
-            </details>
-
-            <details class="mt-6 mb-6 group/desc">
-              <summary class="repo-about inline-flex items-center gap-2 text-sm font-semibold text-marine hover:text-marine-hover">
-                <svg class="chevron w-4 h-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"/></svg>
-                Upstream security pull requests: 140 opened, 23 merged, 82 open
-              </summary>
               <div class="mt-4">
-                <p class="text-sm text-ink-muted leading-relaxed max-w-3xl mb-4">
+                <h4 class="font-serif text-lg font-semibold text-ink mt-2 mb-2">Upstream security pull requests: 140 opened, 23 merged, 82 open</h4>
+<p class="text-sm text-ink-muted leading-relaxed max-w-3xl mb-4">
                   Every finding it can prove goes upstream as a pull request. The counts below are generated from GitHub:
                 </p>
-            <details class="mb-4 max-w-3xl group/desc">
-              <summary class="repo-about inline-flex items-center gap-2 text-sm font-semibold text-marine hover:text-marine-hover">
-                <svg class="chevron w-4 h-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"/></svg>
-                How these numbers are counted
-              </summary>
               <p class="text-sm text-ink-muted leading-relaxed mt-3">Shengcun is pointed at selected public repositories several times a day. Every finding it can prove becomes a pull request to that project — half engine testing on real code, half giving the fix back upstream. The numbers are generated from GitHub, not typed in: merged upstream means a maintainer took the fix, open is a review queue rather than a trophy (and it gates how many more we may file), and every close is counted by reason, with the deciding sentence in the <a class="underline decoration-linen-300 hover:text-ink transition-colors" href="https://codeberg.org/ronisaguey/shengcun-showcase/src/branch/main/docs/closed-prs.md">showcase</a>.</p>
-            </details>
             <!-- PR_STATS:BEGIN -->
-<table class="w-full border border-linen-200 rounded-xl overflow-hidden mb-6">
-  <thead class="bg-linen-100">
+<table class="w-full mb-6 text-sm">
+  <thead>
     <tr class="text-ink-muted uppercase tracking-wide">
       <th class="text-left px-4 py-2.5 font-medium">Pull requests opened upstream</th>
       <th class="px-4 py-2.5 font-medium" style="text-align:right;white-space:nowrap">Count</th>
@@ -272,8 +229,8 @@
   </tbody>
 </table>
 <p class="text-xs text-ink-muted uppercase tracking-wide mb-2">Closed without a merge, by reason</p>
-<table class="w-full border border-linen-200 rounded-xl overflow-hidden mb-6">
-  <thead class="bg-linen-100">
+<table class="w-full mb-6 text-sm">
+  <thead>
     <tr class="text-ink-muted uppercase tracking-wide">
       <th class="text-left px-4 py-2.5 font-medium">Reason</th>
       <th class="px-4 py-2.5 font-medium" style="text-align:right;white-space:nowrap">Count</th>
@@ -291,17 +248,14 @@
 </table>
 <!-- PR_STATS:END -->
               </div>
-            </details>
             <p class="text-sm text-ink-muted mb-6 pt-5 border-t border-linen-200">Detection runs 332 rules, 79 secret detectors, AST, taint and IaC checks. Enforcement is a pre-push hook plus a server-side gate, and the runtime is Python standard library only, air-gapped.</p>
-
             <div class="flex flex-wrap items-center gap-2">
-              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-linen-200 text-ink-soft">Python 3</span>
-              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-linen-200 text-ink-soft">AST Analysis</span>
-              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-linen-200 text-ink-soft">SARIF 2.1.0</span>
-              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-linen-200 text-ink-soft">Git Hooks</span>
-              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-linen-200 text-ink-soft">MCP Auditing</span>
+              <span class="text-xs font-medium text-ink-soft">Python 3</span>
+              <span class="text-xs font-medium text-ink-soft">AST Analysis</span>
+              <span class="text-xs font-medium text-ink-soft">SARIF 2.1.0</span>
+              <span class="text-xs font-medium text-ink-soft">Git Hooks</span>
+              <span class="text-xs font-medium text-ink-soft">MCP Auditing</span>
             </div>
-
             <div class="mt-6 pt-5 border-t border-linen-200 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
               <p class="text-sm text-ink-muted">Releases, the AGPL-3.0 lite edition, and the day the SaaS opens.</p>
               <a href="/alerts" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-full bg-marine hover:bg-marine-hover text-white text-sm sm:text-base font-bold tracking-wide ring-2 ring-marine/25 ring-offset-2 ring-offset-linen-50 transition-all shadow-warm-md hover:shadow-warm-lg flex-shrink-0">
@@ -311,15 +265,12 @@
               </a>
             </div>
           </div>
-
-
           <!-- Flagship pair: rust-graph & oculus-lite -->
           <div class="grid md:grid-cols-2 gap-6">
-
             <div class="bg-linen-50 rounded-3xl border border-linen-300 p-7 sm:p-8 flex flex-col justify-between hover:shadow-warm-lg transition-all">
               <div>
                 <div class="flex items-center space-x-3.5 mt-3 mb-4">
-                  <div class="w-12 h-12 rounded-xl bg-white border border-linen-300 flex items-center justify-center text-marine">
+                  <div class="w-12 h-12 flex items-center justify-center text-marine flex-shrink-0">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M6 6.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zm12 0a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM12 3.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM12 15.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM8.2 9.9l2.3 1.3M15.8 9.9l-2.3 1.3M12 9v6"/></svg>
                   </div>
                   <div>
@@ -330,23 +281,16 @@
                   <p class="text-sm text-ink-muted leading-relaxed mt-3">
                   An in-development native Rust replacement for legacy tree-sitter: one static binary with <strong class="text-ink font-semibold">zero dependencies</strong> that lexes 43 languages and streams symbols, calls, imports and per-function value flow — the parse layer under Shengcun.
                   </p>
-                  <details class="mt-3 group/desc">
-                    <summary class="repo-about inline-flex items-center gap-2 text-xs font-semibold text-marine hover:text-marine-hover">
-                      <svg class="chevron w-3.5 h-3.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"/></svg>
-                      Read the full description
-                    </summary>
                     <p class="text-sm text-ink-muted leading-relaxed mt-2">No tree-sitter dependency, no serde, no regex: the SHA-256, the JSON writer and the lexer are in the box. Deterministic to the byte, memory-bounded by spooling to disk, and honest by construction — every edge is marked extracted or inferred, never guessed. The grammar coverage is still filling in; tree-sitter is kept as the fallback until the native parser reaches parity on every language.</p>
-                  </details>
               </div>
               <div class="pt-4 mt-5 border-t border-linen-200">
                 <a href="https://github.com/ronisaguey-ux/rust-graph" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline">View on GitHub</a>
               </div>
             </div>
-
             <div class="bg-linen-50 rounded-3xl border border-linen-300 p-7 sm:p-8 flex flex-col justify-between hover:shadow-warm-lg transition-all">
               <div>
                 <div class="flex items-center space-x-3.5 mt-3 mb-4">
-                  <div class="w-12 h-12 rounded-xl bg-white border border-linen-300 flex items-center justify-center text-marine">
+                  <div class="w-12 h-12 flex items-center justify-center text-marine flex-shrink-0">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 17l4.5-5 3.5 3L15.5 8l5.5 3"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 21h18"/></svg>
                   </div>
                   <div>
@@ -357,38 +301,28 @@
                   <p class="text-sm text-ink-muted leading-relaxed">
                   A <strong class="text-ink font-semibold">quantitative genetic algorithm</strong> trading system that runs live, paper and backtest from one deterministic core — Rust engine, Flutter dashboard, risk gates and a kill switch.
                   </p>
-                  <details class="mt-3 group/desc">
-                    <summary class="repo-about inline-flex items-center gap-2 text-xs font-semibold text-marine hover:text-marine-hover">
-                      <svg class="chevron w-3.5 h-3.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"/></svg>
-                      Read the full description
-                    </summary>
                     <p class="text-sm text-ink-muted leading-relaxed mt-2">The private engine evolves its own strategy parameter set; this edition ships the machinery you can read and run — a deterministic event-driven matching core, strict order lifecycle, risk gates with a kill switch, a bar-by-bar backtester, a paper trader, and a live path that refuses to start without explicit flags and credentials. One core drives all three modes, so a strategy is measured identically in backtest, paper and live.</p>
-                  </details>
               </div>
               <div class="pt-4 mt-5 border-t border-linen-200">
                 <a href="https://github.com/ronisaguey-ux/oculus-lite" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline">View on GitHub</a>
               </div>
             </div>
-
           </div>
-
-          
           <!-- Helpotron Spotlight -->
           <div class="bg-linen-50 rounded-3xl border border-linen-300 p-7 sm:p-9 hover:shadow-warm-lg transition-all relative overflow-hidden group">
             <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-6 mb-6">
               <div class="flex items-start space-x-4 sm:space-x-5">
-                <img src="/assets/helpotron_logo.jpeg" alt="Helpotron" class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl object-cover border-2 border-linen-300 shadow-warm-sm flex-shrink-0">
+                <img src="/assets/helpotron_logo.jpeg" alt="Helpotron" class="w-16 h-16 sm:w-20 sm:h-20 object-cover flex-shrink-0">
                 <div>
                   <div class="flex flex-wrap items-center gap-2.5 mb-1.5">
                     <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-ink">Helpotron</h3>
-                    <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-amber-50 text-amber-800 border border-amber-200">
+                    <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-ink">
                       <span class="w-2 h-2 rounded-full bg-amber-500 mr-1.5"></span>Built, not launched
                     </span>
                   </div>
                   <span class="text-sm font-medium text-marine block">AI study workspace, portfolio build</span>
                 </div>
               </div>
-
               <div class="flex items-center gap-3">
                 <a href="https://github.com/ronisaguey-ux/Helpotron" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full bg-white hover:bg-linen-100 border border-linen-300 text-ink text-xs sm:text-sm font-semibold transition-all shadow-warm-sm flex items-center gap-1.5">
                   <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
@@ -396,44 +330,33 @@
                 </a>
               </div>
             </div>
-
-            <details class="mb-6 max-w-3xl group/desc">
-              <summary class="repo-about inline-flex items-center gap-2 text-sm font-semibold text-marine hover:text-marine-hover">
-                <svg class="chevron w-4 h-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"/></svg>
-                Read the full description
-              </summary>
               <p class="text-base text-ink-muted leading-relaxed mt-3">
               A SaaS I built for university students and chose not to launch. It took a student's own course material — slides, PDFs, lecture notes — and turned it into study plans, practice questions and graded answers on demand. It ran as a real multi-tenant product with real users: FastAPI backend, React front end, per-student data isolation and metered usage. What it never had was a route to market I was willing to fund, so it stays here as a portfolio piece. The honest version is: shipped, used, parked.
               </p>
-            </details>
-
             <p class="text-sm text-ink-muted mb-6 pt-5 border-t border-linen-200">The architecture is FastAPI and React 19, multi-tenant; state lives in SQLite WAL with a token ledger. Built, used, and not launched.</p>
-
             <div class="flex flex-wrap items-center gap-2">
-              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-linen-200 text-ink-soft">React 19</span>
-              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-linen-200 text-ink-soft">FastAPI</span>
-              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-linen-200 text-ink-soft">SQLite WAL</span>
-              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-linen-200 text-ink-soft">Model Context Protocol (MCP)</span>
-              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-linen-200 text-ink-soft">Chrome MV3</span>
+              <span class="text-xs font-medium text-ink-soft">React 19</span>
+              <span class="text-xs font-medium text-ink-soft">FastAPI</span>
+              <span class="text-xs font-medium text-ink-soft">SQLite WAL</span>
+              <span class="text-xs font-medium text-ink-soft">Model Context Protocol (MCP)</span>
+              <span class="text-xs font-medium text-ink-soft">Chrome MV3</span>
             </div>
           </div>
-
           <!-- T2B Spotlight -->
           <div class="bg-linen-50 rounded-3xl border border-linen-300 p-7 sm:p-9 hover:shadow-warm-lg transition-all relative overflow-hidden group">
             <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-6 mb-6">
               <div class="flex items-start space-x-4 sm:space-x-5">
-                <img src="/assets/t2b_logo.svg" alt="T2B Logo" class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl object-cover border-2 border-linen-300 shadow-warm-sm flex-shrink-0 bg-[#1b1c1c] p-2">
+                <img src="/assets/t2b_logo.svg" alt="T2B Logo" class="w-16 h-16 sm:w-20 sm:h-20 object-cover flex-shrink-0 bg-[#1b1c1c] p-2">
                 <div>
                   <div class="flex flex-wrap items-center gap-2.5 mb-1.5">
                     <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-ink">T2B Qualification Engine</h3>
-                    <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-blue-50 text-blue-800 border border-blue-200">
+                    <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-ink">
                       <span class="w-2 h-2 rounded-full bg-blue-500 mr-1.5 animate-pulse"></span>Autonomous Revenue Pipeline
                     </span>
                   </div>
                   <span class="text-sm font-medium text-marine block">Autonomous Trade Contractor Qualification & CRM</span>
                 </div>
               </div>
-
               <div class="flex items-center gap-3">
                 <a href="https://github.com/ronisaguey-ux/T2B" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full bg-white hover:bg-linen-100 border border-linen-300 text-ink text-xs sm:text-sm font-semibold transition-all shadow-warm-sm flex items-center gap-1.5">
                   <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
@@ -441,41 +364,24 @@
                 </a>
               </div>
             </div>
-
-            <details class="mb-6 max-w-3xl group/desc">
-              <summary class="repo-about inline-flex items-center gap-2 text-sm font-semibold text-marine hover:text-marine-hover">
-                <svg class="chevron w-4 h-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"/></svg>
-                Read the full description
-              </summary>
               <p class="text-base text-ink-muted leading-relaxed mt-3">
               An end-to-end sales qualification and lead engagement platform for commercial contractors (roofing, solar, HVAC). Automatically ingests municipal permit ETL data, executes multi-channel AI conversational loops across Twilio SMS and Telegram with zero human touch, and routes high-intent qualified jobs directly into a paywalled contractor portal with Stripe billing integration.
               </p>
-            </details>
-
             <p class="text-sm text-ink-muted mb-6 pt-5 border-t border-linen-200">Channels run over Twilio SMS and the Telegram Bot API, ingestion reads municipal permit ETL and geospatial data, and monetization is a paywalled contractor portal with Stripe credits.</p>
-
             <div class="flex flex-wrap items-center gap-2">
-              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-linen-200 text-ink-soft">Python / FastAPI</span>
-              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-linen-200 text-ink-soft">Twilio SMS</span>
-              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-linen-200 text-ink-soft">Telegram Bot API</span>
-              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-linen-200 text-ink-soft">Permit ETL</span>
-              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-linen-200 text-ink-soft">Stripe API</span>
+              <span class="text-xs font-medium text-ink-soft">Python / FastAPI</span>
+              <span class="text-xs font-medium text-ink-soft">Twilio SMS</span>
+              <span class="text-xs font-medium text-ink-soft">Telegram Bot API</span>
+              <span class="text-xs font-medium text-ink-soft">Permit ETL</span>
+              <span class="text-xs font-medium text-ink-soft">Stripe API</span>
             </div>
           </div>
-
         </div>
-
         <div class="mb-8 pt-2">
           <h3 class="font-serif text-2xl font-normal text-ink mt-1 tracking-tight">
             Security Gates, Context Compaction & Runtimes
           </h3>
         </div>
-
-        <details class="group/desc">
-          <summary class="repo-about inline-flex items-center gap-2 text-sm font-semibold text-marine hover:text-marine-hover mb-2">
-            <svg class="chevron w-4 h-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"/></svg>
-            Show the 8 agent-infrastructure projects
-          </summary>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div class="md:col-span-2 pt-4">
             <h3 class="font-serif text-2xl text-ink font-normal mt-1">Keys, commits and supply chain, defended before they leave the machine</h3>
@@ -484,7 +390,7 @@
           <div class="bg-linen-50 rounded-2xl border border-linen-300 p-6 sm:p-7 flex flex-col justify-between hover:shadow-warm-md transition-all">
             <div>
               <div class="flex items-center space-x-3.5 mb-4">
-                <div class="w-12 h-12 rounded-xl bg-white border border-linen-300 flex items-center justify-center text-marine">
+                <div class="w-12 h-12 flex items-center justify-center text-marine flex-shrink-0">
                   <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
                 </div>
                 <div>
@@ -492,15 +398,9 @@
                   <span class="text-xs text-ink-muted">Credential-Isolating Vault</span>
                 </div>
               </div>
-              <details class="mb-4">
-                <summary class="repo-about inline-flex items-center gap-1.5 text-xs font-semibold text-marine hover:text-marine-hover">
-                  <svg class="chevron w-3.5 h-3.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"/></svg>
-                  Read more
-                </summary>
                 <p class="text-sm text-ink-muted leading-relaxed mt-2">
                 The agent never touches a real key. It holds a dummy (<code>sc_FK_…</code>), sends it to a loopback proxy, and the proxy swaps in the real credential on the way out — AES-GCM vault, Argon2id-derived key, per-request host allowlist. A leaked dummy is worthless anywhere except this machine.
                 </p>
-              </details>
             </div>
             <div class="pt-4 border-t border-linen-200">
               <a href="https://github.com/ronisaguey-ux/secret-condom" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline flex items-center">
@@ -512,7 +412,7 @@
           <div class="bg-linen-50 rounded-2xl border border-linen-300 p-6 sm:p-7 flex flex-col justify-between hover:shadow-warm-md transition-all">
             <div>
               <div class="flex items-center space-x-3.5 mb-4">
-                <div class="w-12 h-12 rounded-xl bg-white border border-linen-300 flex items-center justify-center text-marine">
+                <div class="w-12 h-12 flex items-center justify-center text-marine flex-shrink-0">
                   <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
                 </div>
                 <div>
@@ -520,15 +420,9 @@
                   <span class="text-xs text-ink-muted">Pre-Push Security Gate</span>
                 </div>
               </div>
-              <details class="mb-4">
-                <summary class="repo-about inline-flex items-center gap-1.5 text-xs font-semibold text-marine hover:text-marine-hover">
-                  <svg class="chevron w-3.5 h-3.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"/></svg>
-                  Read more
-                </summary>
                 <p class="text-sm text-ink-muted leading-relaxed mt-2">
                 Air-gapped Git pre-push policy gate for AI agents. Enforces atomic commits, limits change size, and blocks secret leaks behind isolated proxies.
                 </p>
-              </details>
             </div>
             <div class="pt-4 border-t border-linen-200">
               <a href="https://github.com/ronisaguey-ux/commit-condom" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline flex items-center">
@@ -543,7 +437,7 @@
           <div class="bg-linen-50 rounded-2xl border border-linen-300 p-6 sm:p-7 flex flex-col justify-between hover:shadow-warm-md transition-all">
             <div>
               <div class="flex items-center space-x-3.5 mb-4">
-                <div class="w-12 h-12 rounded-xl bg-white border border-linen-300 flex items-center justify-center text-marine">
+                <div class="w-12 h-12 flex items-center justify-center text-marine flex-shrink-0">
                   <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
                 </div>
                 <div>
@@ -551,15 +445,9 @@
                   <span class="text-xs text-ink-muted">Dynamic Schema Compactor</span>
                 </div>
               </div>
-              <details class="mb-4">
-                <summary class="repo-about inline-flex items-center gap-1.5 text-xs font-semibold text-marine hover:text-marine-hover">
-                  <svg class="chevron w-3.5 h-3.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"/></svg>
-                  Read more
-                </summary>
                 <p class="text-sm text-ink-muted leading-relaxed mt-2">
                 Lets agents search and retrieve tool schemas on demand: a searchable index of crisp 30–100 word functional definitions with clear titles, so models understand tool capabilities without context bloat. The full schema is fetched only when a tool is called — eliminating schema drift, token exhaustion, and tool hallucinations across 1,100+ tools.
                 </p>
-              </details>
             </div>
             <div class="pt-4 border-t border-linen-200">
               <a href="https://github.com/ronisaguey-ux/tool-call-condom" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline flex items-center">
@@ -571,7 +459,7 @@
           <div class="bg-linen-50 rounded-2xl border border-linen-300 p-6 sm:p-7 flex flex-col justify-between hover:shadow-warm-md transition-all">
             <div>
               <div class="flex items-center space-x-3.5 mb-4">
-                <div class="w-12 h-12 rounded-xl bg-white border border-linen-300 flex items-center justify-center text-marine">
+                <div class="w-12 h-12 flex items-center justify-center text-marine flex-shrink-0">
                   <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 7v10c0 2 1 3 3 3h10c2 0 3-1 3-3V7c0-2-1-3-3-3H7c-2 0-3 1-3 3zm0 4h16M9 4v4m6-4v4"/></svg>
                 </div>
                 <div>
@@ -579,15 +467,9 @@
                   <span class="text-xs text-ink-muted">Prefix-Cached Persistent Memory</span>
                 </div>
               </div>
-              <details class="mb-4">
-                <summary class="repo-about inline-flex items-center gap-1.5 text-xs font-semibold text-marine hover:text-marine-hover">
-                  <svg class="chevron w-3.5 h-3.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"/></svg>
-                  Read more
-                </summary>
                 <p class="text-sm text-ink-muted leading-relaxed mt-2">
                 Injects persistent, structured memory into every agent turn while strictly safeguarding provider prefix caches. Enforces an append-only memory policy that only permits in-place rewrites immediately following compaction events, paired with rigorous word budgets and terse output constraints to permanently prevent agents from yapping their context window away.
                 </p>
-              </details>
             </div>
             <div class="pt-4 border-t border-linen-200">
               <a href="https://github.com/ronisaguey-ux/memory-condom" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline flex items-center">
@@ -599,7 +481,7 @@
           <div class="bg-linen-50 rounded-2xl border border-linen-300 p-6 sm:p-7 flex flex-col justify-between hover:shadow-warm-md transition-all">
             <div>
               <div class="flex items-center space-x-3.5 mb-4">
-                <div class="w-12 h-12 rounded-xl bg-white border border-linen-300 flex items-center justify-center text-marine">
+                <div class="w-12 h-12 flex items-center justify-center text-marine flex-shrink-0">
                   <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
                 </div>
                 <div>
@@ -607,15 +489,9 @@
                   <span class="text-xs text-ink-muted">Write-Time Output Compressor</span>
                 </div>
               </div>
-              <details class="mb-4">
-                <summary class="repo-about inline-flex items-center gap-1.5 text-xs font-semibold text-marine hover:text-marine-hover">
-                  <svg class="chevron w-3.5 h-3.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"/></svg>
-                  Read more
-                </summary>
                 <p class="text-sm text-ink-muted leading-relaxed mt-2">
                 Deterministic write-time tool output compressor and deduplicator. Collapses repetitive logs, test runs, JSON, and diffs before ingestion into agent context to protect provider prefix caches.
                 </p>
-              </details>
             </div>
             <div class="pt-4 border-t border-linen-200">
               <a href="https://github.com/ronisaguey-ux/token-condom" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline flex items-center">
@@ -627,7 +503,7 @@
           <div class="bg-linen-50 rounded-2xl border border-linen-300 p-6 sm:p-7 flex flex-col justify-between hover:shadow-warm-md transition-all">
             <div>
               <div class="flex items-center space-x-3.5 mb-4">
-                <div class="w-12 h-12 rounded-xl bg-white border border-linen-300 flex items-center justify-center text-marine">
+                <div class="w-12 h-12 flex items-center justify-center text-marine flex-shrink-0">
                   <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M18.364 18.364A9 9 0 005.636 5.636m12.728 12.728A9 9 0 015.636 5.636m12.728 12.728L5.636 5.636"/></svg>
                 </div>
                 <div>
@@ -635,15 +511,9 @@
                   <span class="text-xs text-ink-muted">Loop Abort Plugin</span>
                 </div>
               </div>
-              <details class="mb-4">
-                <summary class="repo-about inline-flex items-center gap-1.5 text-xs font-semibold text-marine hover:text-marine-hover">
-                  <svg class="chevron w-3.5 h-3.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"/></svg>
-                  Read more
-                </summary>
                 <p class="text-sm text-ink-muted leading-relaxed mt-2">
                 Streaming reasoning loop detector: intercepts repetitive model generation in real-time, aborts looping turns within hundreds of characters rather than tens of thousands, and preserves normal code and logs.
                 </p>
-              </details>
             </div>
             <div class="pt-4 border-t border-linen-200">
               <a href="https://github.com/ronisaguey-ux/spiral-condom" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline flex items-center">
@@ -655,7 +525,7 @@
           <div class="bg-linen-50 rounded-2xl border border-linen-300 p-6 sm:p-7 flex flex-col justify-between hover:shadow-warm-md transition-all">
             <div>
               <div class="flex items-center space-x-3.5 mb-4">
-                <div class="w-12 h-12 rounded-xl bg-white border border-linen-300 flex items-center justify-center text-marine">
+                <div class="w-12 h-12 flex items-center justify-center text-marine flex-shrink-0">
                   <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 17h5l-1.4-1.4A2 2 0 0118 14.2V11a6 6 0 10-12 0v3.2a2 2 0 01-.6 1.4L4 17h5m6 0a3 3 0 11-6 0"/></svg>
                 </div>
                 <div>
@@ -663,15 +533,9 @@
                   <span class="text-xs text-ink-muted">Agent Wake Budget</span>
                 </div>
               </div>
-              <details class="mb-4">
-                <summary class="repo-about inline-flex items-center gap-1.5 text-xs font-semibold text-marine hover:text-marine-hover">
-                  <svg class="chevron w-3.5 h-3.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"/></svg>
-                  Read more
-                </summary>
                 <p class="text-sm text-ink-muted leading-relaxed mt-2">
                 Everything that wakes an OpenCode agent — the Telegram wake path, the budget tool, the watchers — in one repo. No wake may exceed 200 tokens, enforced at creation and re-checked before firing, because every wake is a full-context turn paid for in uncached input.
                 </p>
-              </details>
             </div>
             <div class="pt-4 border-t border-linen-200">
               <a href="https://github.com/ronisaguey-ux/wake-condom" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline flex items-center">
@@ -683,7 +547,7 @@
           <div class="bg-linen-50 rounded-2xl border border-linen-300 p-6 sm:p-7 flex flex-col justify-between hover:shadow-warm-md transition-all">
             <div>
               <div class="flex items-center space-x-3.5 mb-4">
-                <div class="w-12 h-12 rounded-xl bg-white border border-linen-300 flex items-center justify-center text-marine">
+                <div class="w-12 h-12 flex items-center justify-center text-marine flex-shrink-0">
                   <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"/></svg>
                 </div>
                 <div>
@@ -691,15 +555,9 @@
                   <span class="text-xs text-ink-muted">AST Dependency Guard</span>
                 </div>
               </div>
-              <details class="mb-4">
-                <summary class="repo-about inline-flex items-center gap-1.5 text-xs font-semibold text-marine hover:text-marine-hover">
-                  <svg class="chevron w-3.5 h-3.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"/></svg>
-                  Read more
-                </summary>
                 <p class="text-sm text-ink-muted leading-relaxed mt-2">
                 Cached AST dependency graph over configs, units, scripts and web assets in a symlinked hub. Intercepts edits to guarded files before they break a dependent — rust-graph parses, tree-sitter and regex fall back, and dangling references are caught before the change lands.
                 </p>
-              </details>
             </div>
             <div class="pt-4 border-t border-linen-200">
               <a href="https://github.com/ronisaguey-ux/dependency-condom" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline flex items-center">
@@ -711,7 +569,7 @@
           <div class="bg-linen-50 rounded-2xl border border-linen-300 p-6 sm:p-7 flex flex-col justify-between hover:shadow-warm-md transition-all">
             <div>
               <div class="flex items-center space-x-3.5 mb-4">
-                <div class="w-12 h-12 rounded-xl bg-white border border-linen-300 flex items-center justify-center text-marine">
+                <div class="w-12 h-12 flex items-center justify-center text-marine flex-shrink-0">
                   <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z"/></svg>
                 </div>
                 <div>
@@ -719,15 +577,9 @@
                   <span class="text-xs text-ink-muted">Agent History Search Vault</span>
                 </div>
               </div>
-              <details class="mb-4">
-                <summary class="repo-about inline-flex items-center gap-1.5 text-xs font-semibold text-marine hover:text-marine-hover">
-                  <svg class="chevron w-3.5 h-3.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"/></svg>
-                  Read more
-                </summary>
                 <p class="text-sm text-ink-muted leading-relaxed mt-2">
                 Offline semantic-ish search over every OpenCode tool call and Telegram message: SQLite FTS5 with BM25 x recency, redacted on ingest, append-only with comments, exposed as an MCP server. Pure Python stdlib, no API keys, no embeddings.
                 </p>
-              </details>
             </div>
             <div class="pt-4 border-t border-linen-200">
               <a href="https://github.com/ronisaguey-ux/history-condom" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline flex items-center">
@@ -739,7 +591,7 @@
           <div class="bg-linen-50 rounded-2xl border border-linen-300 p-6 sm:p-7 flex flex-col justify-between hover:shadow-warm-md transition-all">
             <div>
               <div class="flex items-center space-x-3.5 mb-4">
-                <div class="w-12 h-12 rounded-xl bg-white border border-linen-300 flex items-center justify-center text-marine">
+                <div class="w-12 h-12 flex items-center justify-center text-marine flex-shrink-0">
                   <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
                 </div>
                 <div>
@@ -747,15 +599,9 @@
                   <span class="text-xs text-ink-muted">Multi-Lane Fix Executor</span>
                 </div>
               </div>
-              <details class="mb-4">
-                <summary class="repo-about inline-flex items-center gap-1.5 text-xs font-semibold text-marine hover:text-marine-hover">
-                  <svg class="chevron w-3.5 h-3.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"/></svg>
-                  Read more
-                </summary>
                 <p class="text-sm text-ink-muted leading-relaxed mt-2">
                 Autonomous batch fix executor. Parses multi-file audit plans into disjoint batches, drives parallel LLM lanes with automatic failover, applies byte-exact edits, verifies in-process, and escalates stalled steps via a 3-tier solver.
                 </p>
-              </details>
             </div>
             <div class="pt-4 border-t border-linen-200">
               <a href="https://github.com/ronisaguey-ux/AI-coding-orchestrator" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline flex items-center">
@@ -767,7 +613,7 @@
           <div class="bg-linen-50 rounded-2xl border border-linen-300 p-6 sm:p-7 flex flex-col justify-between hover:shadow-warm-md transition-all">
             <div>
               <div class="flex items-center space-x-3.5 mb-4">
-                <div class="w-12 h-12 rounded-xl bg-white border border-linen-300 flex items-center justify-center text-marine">
+                <div class="w-12 h-12 flex items-center justify-center text-marine flex-shrink-0">
                   <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 6h16M4 12h16M4 18h10"/></svg>
                 </div>
                 <div>
@@ -775,15 +621,9 @@
                   <span class="text-xs text-ink-muted">Self-Crystallising Tooling</span>
                 </div>
               </div>
-              <details class="mb-4">
-                <summary class="repo-about inline-flex items-center gap-1.5 text-xs font-semibold text-marine hover:text-marine-hover">
-                  <svg class="chevron w-3.5 h-3.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"/></svg>
-                  Read more
-                </summary>
                 <p class="text-sm text-ink-muted leading-relaxed mt-2">
                 Verified scripts become permanent, typed, categorised tools over MCP, and a compaction publishes new titles without paying a mid-session prefix-cache rebuild. Python and Go runtimes, stdlib only, identical wire behaviour.
                 </p>
-              </details>
             </div>
             <div class="pt-4 border-t border-linen-200">
               <a href="https://github.com/ronisaguey-ux/routine-mcp" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline flex items-center">
@@ -795,7 +635,7 @@
           <div class="bg-linen-50 rounded-2xl border border-linen-300 p-6 sm:p-7 flex flex-col justify-between hover:shadow-warm-md transition-all">
             <div>
               <div class="flex items-center space-x-3.5 mb-4">
-                <div class="w-12 h-12 rounded-xl bg-white border border-linen-300 flex items-center justify-center text-marine">
+                <div class="w-12 h-12 flex items-center justify-center text-marine flex-shrink-0">
                   <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
                 </div>
                 <div>
@@ -803,15 +643,9 @@
                   <span class="text-xs text-ink-muted">Agent API Gateway</span>
                 </div>
               </div>
-              <details class="mb-4">
-                <summary class="repo-about inline-flex items-center gap-1.5 text-xs font-semibold text-marine hover:text-marine-hover">
-                  <svg class="chevron w-3.5 h-3.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"/></svg>
-                  Read more
-                </summary>
                 <p class="text-sm text-ink-muted leading-relaxed mt-2">
                 OpenAI- and Anthropic-compatible HTTP API gateway backed by real browser webchat sessions. Enables Aider, LiteLLM, and Claude Code to drive sessions with complete file and shell tool calling.
                 </p>
-              </details>
             </div>
             <div class="pt-4 border-t border-linen-200">
               <a href="https://github.com/ronisaguey-ux/webchat-to-api-harness" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline flex items-center">
@@ -823,7 +657,7 @@
           <div class="bg-linen-50 rounded-2xl border border-linen-300 p-6 sm:p-7 flex flex-col justify-between hover:shadow-warm-md transition-all">
             <div>
               <div class="flex items-center space-x-3.5 mb-4">
-                <div class="w-12 h-12 rounded-xl bg-white border border-linen-300 flex items-center justify-center text-marine">
+                <div class="w-12 h-12 flex items-center justify-center text-marine flex-shrink-0">
                   <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"/></svg>
                 </div>
                 <div>
@@ -831,15 +665,9 @@
                   <span class="text-xs text-ink-muted">Decision Gate MCP</span>
                 </div>
               </div>
-              <details class="mb-4">
-                <summary class="repo-about inline-flex items-center gap-1.5 text-xs font-semibold text-marine hover:text-marine-hover">
-                  <svg class="chevron w-3.5 h-3.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"/></svg>
-                  Read more
-                </summary>
                 <p class="text-sm text-ink-muted leading-relaxed mt-2">
                 Calibrated probability engine for agent decisions: evaluates candidate actions, returns calibrated confidence scores, and enforces act/escalate thresholds to prevent coin-flip guesses from executing.
                 </p>
-              </details>
             </div>
             <div class="pt-4 border-t border-linen-200">
               <a href="https://github.com/ronisaguey-ux/Laya-jev-mcp" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline flex items-center">
@@ -851,7 +679,7 @@
           <div class="bg-linen-50 rounded-2xl border border-linen-300 p-6 sm:p-7 flex flex-col justify-between hover:shadow-warm-md transition-all">
             <div>
               <div class="flex items-center space-x-3.5 mb-4">
-                <div class="w-12 h-12 rounded-xl bg-white border border-linen-300 flex items-center justify-center text-marine">
+                <div class="w-12 h-12 flex items-center justify-center text-marine flex-shrink-0">
                   <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
                 </div>
                 <div>
@@ -859,15 +687,9 @@
                   <span class="text-xs text-ink-muted">Real-Time Rot Telemetry</span>
                 </div>
               </div>
-              <details class="mb-4">
-                <summary class="repo-about inline-flex items-center gap-1.5 text-xs font-semibold text-marine hover:text-marine-hover">
-                  <svg class="chevron w-3.5 h-3.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"/></svg>
-                  Read more
-                </summary>
                 <p class="text-sm text-ink-muted leading-relaxed mt-2">
                 Attaches directly to active agent sessions to monitor context degradation across 15 behavioral signals—including instruction amnesia, attention dilution, token bucket exhaustion, and error loops. Calculates the exact mathematical compaction knee to execute context compaction at the optimal window, maximizing cognitive coherence while minimizing token costs.
                 </p>
-              </details>
             </div>
             <div class="pt-4 border-t border-linen-200">
               <a href="https://github.com/ronisaguey-ux/context-condom" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline flex items-center">
@@ -875,10 +697,7 @@
               </a>
             </div>
           </div>
-          
         </div>
-        </details>
-
       </div>
     </section>
     <section id="writing" class="py-16 bg-white border-t border-linen-300">
@@ -887,7 +706,6 @@
         <p class="text-base text-ink-muted mt-3 max-w-2xl leading-relaxed">Notes on the engineering behind these tools: <a href="/writing#credential-vault" class="text-marine font-medium underline decoration-linen-300 hover:decoration-marine">what a credential-isolating vault prevents</a>, <a href="/writing#tool-context" class="text-marine font-medium underline decoration-linen-300 hover:decoration-marine">why tool schemas eat your context</a>, and <a href="/writing#pre-push-gate" class="text-marine font-medium underline decoration-linen-300 hover:decoration-marine">a pre-push gate for agent-speed code</a>. <a href="/writing" class="text-marine font-semibold">Read all writing</a>.</p>
       </div>
     </section>
-
     <section id="contact" class="py-20 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="max-w-xl mx-auto text-center space-y-4">
         <h2 class="font-serif text-3xl sm:text-4xl text-ink font-normal tracking-tight">
@@ -897,16 +715,12 @@
           Engineering collaborations, platform integrations, architecture questions.
           What this site stores is on the <a href="/privacy" class="text-marine font-medium underline decoration-linen-300 hover:decoration-marine">privacy page</a>.
         </p>
-
         <p class="text-sm text-ink-muted pt-6">
           Email <a href="mailto:contact@saguey.org" class="text-marine font-semibold underline decoration-linen-300 hover:decoration-marine">contact@saguey.org</a>, Discord <strong class="text-ink">@happypower1k</strong>, or GitHub <a href="https://github.com/ronisaguey-ux" target="_blank" rel="noopener noreferrer" class="text-marine font-semibold underline decoration-linen-300 hover:decoration-marine">36 public repositories</a>.
         </p>
-
       </div>
     </section>
-
   </main>
-
   <!-- Clean Footer -->
   <footer class="bg-linen-200 border-t border-linen-300 py-8 text-xs text-ink-muted">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
@@ -926,7 +740,6 @@
       </div>
     </div>
   </footer>
-
 <script defer>
   // First-party pageview beacon: no cookies, no third party, no identifiers.
   // It only tells the server that JavaScript ran and which page it ran on.
