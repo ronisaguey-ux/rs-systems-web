@@ -307,6 +307,26 @@
                 <a href="https://github.com/ronisaguey-ux/oculus-lite" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline">View on GitHub</a>
               </div>
             </div>
+            <div class="bg-linen-50 rounded-3xl border border-linen-300 p-7 sm:p-8 flex flex-col justify-between hover:shadow-warm-lg transition-all">
+              <div>
+                <div class="flex items-center space-x-3.5 mt-3 mb-4">
+                  <div class="w-12 h-12 flex items-center justify-center text-marine flex-shrink-0">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 3l7 4v5c0 4.5-3 8-7 9-4-1-7-4.5-7-9V7l7-4z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 12l2 2 4-4"/></svg>
+                  </div>
+                  <div>
+                    <h3 class="font-serif text-xl font-semibold text-ink">safety-condom</h3>
+                    <span class="text-xs text-ink-muted">Local guardrail stack for OpenCode agents</span>
+                  </div>
+                </div>
+                  <p class="text-sm text-ink-muted leading-relaxed">
+                  One shared daemon guarding every agent action: a <strong class="text-ink font-semibold">Llama Prompt Guard 2 22M&rarr;86M</strong> injection cascade on model inputs, a calibrated <strong class="text-ink font-semibold">Merlin</strong> classifier on proposed tool calls, and a stripped-payload <strong class="text-ink font-semibold">LlamaFirewall AlignmentCheck</strong> judge on DeepSeek V4.1 Flash.
+                  </p>
+                    <p class="text-sm text-ink-muted leading-relaxed mt-2">Hooks into OpenCode through its own plugin with no token-condom code changes. Every threshold, path, alert route and action is configurable; every scan, score, override and decision is logged for tuning.</p>
+              </div>
+              <div class="pt-4 mt-5 border-t border-linen-200">
+                <a href="https://github.com/ronisaguey-ux/safety-condom" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline">View on GitHub</a>
+              </div>
+            </div>
           </div>
           <!-- Helpotron Spotlight -->
           <div class="bg-linen-50 rounded-3xl border border-linen-300 p-7 sm:p-9 hover:shadow-warm-lg transition-all relative overflow-hidden group">
