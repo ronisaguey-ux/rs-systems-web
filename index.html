@@ -307,26 +307,6 @@
                 <a href="https://github.com/ronisaguey-ux/oculus-lite" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline">View on GitHub</a>
               </div>
             </div>
-            <div class="bg-linen-50 rounded-3xl border border-linen-300 p-7 sm:p-8 flex flex-col justify-between hover:shadow-warm-lg transition-all">
-              <div>
-                <div class="flex items-center space-x-3.5 mt-3 mb-4">
-                  <div class="w-12 h-12 flex items-center justify-center text-marine flex-shrink-0">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 3l7 4v5c0 4.5-3 8-7 9-4-1-7-4.5-7-9V7l7-4z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 12l2 2 4-4"/></svg>
-                  </div>
-                  <div>
-                    <h3 class="font-serif text-xl font-semibold text-ink">safety-condom</h3>
-                    <span class="text-xs text-ink-muted">Local guardrail stack for OpenCode agents</span>
-                  </div>
-                </div>
-                  <p class="text-sm text-ink-muted leading-relaxed">
-                  One shared daemon guarding every agent action: a <strong class="text-ink font-semibold">Llama Prompt Guard 2 22M&rarr;86M</strong> injection cascade on model inputs, a calibrated <strong class="text-ink font-semibold">Merlin</strong> classifier on proposed tool calls, and a stripped-payload <strong class="text-ink font-semibold">LlamaFirewall AlignmentCheck</strong> judge on DeepSeek V4.1 Flash.
-                  </p>
-                    <p class="text-sm text-ink-muted leading-relaxed mt-2">Hooks into OpenCode through its own plugin with no token-condom code changes. Every threshold, path, alert route and action is configurable; every scan, score, override and decision is logged for tuning.</p>
-              </div>
-              <div class="pt-4 mt-5 border-t border-linen-200">
-                <a href="https://github.com/ronisaguey-ux/safety-condom" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline">View on GitHub</a>
-              </div>
-            </div>
           </div>
           <!-- Helpotron Spotlight -->
           <div class="bg-linen-50 rounded-3xl border border-linen-300 p-7 sm:p-9 hover:shadow-warm-lg transition-all relative overflow-hidden group">
@@ -397,23 +377,256 @@
             </div>
           </div>
         </div>
-        <div class="mb-8 pt-2">
-          <h3 class="font-serif text-2xl font-normal text-ink mt-1 tracking-tight">
+        <div id="condom-stack" class="mb-6 pt-6 border-t border-linen-200">
+          <h3 class="font-serif text-2xl sm:text-3xl font-normal text-ink mt-1 tracking-tight">
             My agentic condom stack
           </h3>
+          <p class="text-sm text-ink-muted mt-2">Security gates, context compaction and agent runtimes — every condom in the stack.</p>
         </div>
-        <div class="flex flex-wrap gap-3">
-              <a href="https://github.com/ronisaguey-ux/secret-condom" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-md text-xs font-medium bg-linen-200 text-ink-soft hover:underline">secret-condom</a>
-              <a href="https://github.com/ronisaguey-ux/commit-condom" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-md text-xs font-medium bg-linen-200 text-ink-soft hover:underline">commit-condom</a>
-              <a href="https://github.com/ronisaguey-ux/tool-call-condom" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-md text-xs font-medium bg-linen-200 text-ink-soft hover:underline">tool-call-condom</a>
-              <a href="https://github.com/ronisaguey-ux/token-condom" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-md text-xs font-medium bg-linen-200 text-ink-soft hover:underline">token-condom</a>
-              <a href="https://github.com/ronisaguey-ux/memory-condom" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-md text-xs font-medium bg-linen-200 text-ink-soft hover:underline">memory-condom</a>
-              <a href="https://github.com/ronisaguey-ux/safety-condom" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-md text-xs font-medium bg-linen-200 text-ink-soft hover:underline">safety-condom</a>
-              <a href="https://github.com/ronisaguey-ux/wake-condom" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-md text-xs font-medium bg-linen-200 text-ink-soft hover:underline">wake-condom</a>
-              <a href="https://github.com/ronisaguey-ux/dependency-condom" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-md text-xs font-medium bg-linen-200 text-ink-soft hover:underline">dependency-condom</a>
-              <a href="https://github.com/ronisaguey-ux/history-condom" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-md text-xs font-medium bg-linen-200 text-ink-soft hover:underline">history-condom</a>
-              <a href="https://github.com/ronisaguey-ux/spiral-condom" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-md text-xs font-medium bg-linen-200 text-ink-soft hover:underline">spiral-condom</a>
-              <a href="https://github.com/ronisaguey-ux/context-condom" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-md text-xs font-medium bg-linen-200 text-ink-soft hover:underline">context-condom</a>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <!-- secret-condom -->
+          <div class="bg-linen-50 rounded-2xl border border-linen-300 p-6 sm:p-7 flex flex-col justify-between hover:shadow-warm-md transition-all">
+            <div>
+              <div class="flex items-center space-x-3.5 mb-4">
+                <div class="w-12 h-12 flex items-center justify-center text-marine flex-shrink-0">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+                </div>
+                <div>
+                  <h3 class="font-serif text-xl font-semibold text-ink">secret-condom</h3>
+                  <span class="text-xs text-ink-muted">Credential-Isolating Vault</span>
+                </div>
+              </div>
+                <p class="text-sm text-ink-muted leading-relaxed mt-2">
+                The agent never touches a real key. It holds a dummy (<code>sc_FK_…</code>), sends it to a loopback proxy, and the proxy swaps in the real credential on the way out — AES-GCM vault, Argon2id-derived key, per-request host allowlist. A leaked dummy is worthless anywhere except this machine.
+                </p>
+            </div>
+            <div class="pt-4 border-t border-linen-200">
+              <a href="https://github.com/ronisaguey-ux/secret-condom" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline flex items-center">
+                View on GitHub
+              </a>
+            </div>
+          </div>
+          <!-- commit-condom -->
+          <div class="bg-linen-50 rounded-2xl border border-linen-300 p-6 sm:p-7 flex flex-col justify-between hover:shadow-warm-md transition-all">
+            <div>
+              <div class="flex items-center space-x-3.5 mb-4">
+                <div class="w-12 h-12 flex items-center justify-center text-marine flex-shrink-0">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+                </div>
+                <div>
+                  <h3 class="font-serif text-xl font-semibold text-ink">commit-condom</h3>
+                  <span class="text-xs text-ink-muted">Pre-Push Security Gate</span>
+                </div>
+              </div>
+                <p class="text-sm text-ink-muted leading-relaxed mt-2">
+                Air-gapped Git pre-push policy gate for AI agents. Enforces atomic commits, limits change size, and blocks secret leaks behind isolated proxies.
+                </p>
+            </div>
+            <div class="pt-4 border-t border-linen-200">
+              <a href="https://github.com/ronisaguey-ux/commit-condom" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline flex items-center">
+                View on GitHub
+              </a>
+            </div>
+          </div>
+          <div class="md:col-span-2 pt-4">
+            <h3 class="font-serif text-2xl text-ink font-normal mt-1">The harness an agent actually runs on</h3>
+          </div>
+          <!-- tool-call-compactor -->
+          <div class="bg-linen-50 rounded-2xl border border-linen-300 p-6 sm:p-7 flex flex-col justify-between hover:shadow-warm-md transition-all">
+            <div>
+              <div class="flex items-center space-x-3.5 mb-4">
+                <div class="w-12 h-12 flex items-center justify-center text-marine flex-shrink-0">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
+                </div>
+                <div>
+                  <h3 class="font-serif text-xl font-semibold text-ink">tool-call-condom</h3>
+                  <span class="text-xs text-ink-muted">Dynamic Schema Compactor</span>
+                </div>
+              </div>
+                <p class="text-sm text-ink-muted leading-relaxed mt-2">
+                Lets agents search and retrieve tool schemas on demand: a searchable index of crisp 30–100 word functional definitions with clear titles, so models understand tool capabilities without context bloat. The full schema is fetched only when a tool is called — eliminating schema drift, token exhaustion, and tool hallucinations across 1,100+ tools.
+                </p>
+            </div>
+            <div class="pt-4 border-t border-linen-200">
+              <a href="https://github.com/ronisaguey-ux/tool-call-condom" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline flex items-center">
+                View on GitHub
+              </a>
+            </div>
+          </div>
+          <!-- memory-condom -->
+          <div class="bg-linen-50 rounded-2xl border border-linen-300 p-6 sm:p-7 flex flex-col justify-between hover:shadow-warm-md transition-all">
+            <div>
+              <div class="flex items-center space-x-3.5 mb-4">
+                <div class="w-12 h-12 flex items-center justify-center text-marine flex-shrink-0">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 7v10c0 2 1 3 3 3h10c2 0 3-1 3-3V7c0-2-1-3-3-3H7c-2 0-3 1-3 3zm0 4h16M9 4v4m6-4v4"/></svg>
+                </div>
+                <div>
+                  <h3 class="font-serif text-xl font-semibold text-ink">memory-condom</h3>
+                  <span class="text-xs text-ink-muted">Prefix-Cached Persistent Memory</span>
+                </div>
+              </div>
+                <p class="text-sm text-ink-muted leading-relaxed mt-2">
+                Injects persistent, structured memory into every agent turn while strictly safeguarding provider prefix caches. Enforces an append-only memory policy that only permits in-place rewrites immediately following compaction events, paired with rigorous word budgets and terse output constraints to permanently prevent agents from yapping their context window away.
+                </p>
+            </div>
+            <div class="pt-4 border-t border-linen-200">
+              <a href="https://github.com/ronisaguey-ux/memory-condom" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline flex items-center">
+                View on GitHub
+              </a>
+            </div>
+          </div>
+          <!-- token-condom -->
+          <div class="bg-linen-50 rounded-2xl border border-linen-300 p-6 sm:p-7 flex flex-col justify-between hover:shadow-warm-md transition-all">
+            <div>
+              <div class="flex items-center space-x-3.5 mb-4">
+                <div class="w-12 h-12 flex items-center justify-center text-marine flex-shrink-0">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                </div>
+                <div>
+                  <h3 class="font-serif text-xl font-semibold text-ink">token-condom</h3>
+                  <span class="text-xs text-ink-muted">Write-Time Output Compressor</span>
+                </div>
+              </div>
+                <p class="text-sm text-ink-muted leading-relaxed mt-2">
+                Deterministic write-time tool output compressor and deduplicator. Collapses repetitive logs, test runs, JSON, and diffs before ingestion into agent context to protect provider prefix caches.
+                </p>
+            </div>
+            <div class="pt-4 border-t border-linen-200">
+              <a href="https://github.com/ronisaguey-ux/token-condom" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline flex items-center">
+                View on GitHub
+              </a>
+            </div>
+          </div>
+            <div class="bg-linen-50 rounded-2xl border border-linen-300 p-6 sm:p-7 flex flex-col justify-between hover:shadow-warm-md transition-all">
+              <div>
+                <div class="flex items-center space-x-3.5 mt-3 mb-4">
+                  <div class="w-12 h-12 flex items-center justify-center text-marine flex-shrink-0">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 3l7 4v5c0 4.5-3 8-7 9-4-1-7-4.5-7-9V7l7-4z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 12l2 2 4-4"/></svg>
+                  </div>
+                  <div>
+                    <h3 class="font-serif text-xl font-semibold text-ink">safety-condom</h3>
+                    <span class="text-xs text-ink-muted">Local guardrail stack for OpenCode agents</span>
+                  </div>
+                </div>
+                  <p class="text-sm text-ink-muted leading-relaxed">
+                  One shared daemon guarding every agent action: a <strong class="text-ink font-semibold">Llama Prompt Guard 2 22M&rarr;86M</strong> injection cascade on model inputs, a calibrated <strong class="text-ink font-semibold">Merlin</strong> classifier on proposed tool calls, and a stripped-payload <strong class="text-ink font-semibold">LlamaFirewall AlignmentCheck</strong> judge on DeepSeek V4.1 Flash.
+                  </p>
+                    <p class="text-sm text-ink-muted leading-relaxed mt-2">Hooks into OpenCode through its own plugin with no token-condom code changes. Every threshold, path, alert route and action is configurable; every scan, score, override and decision is logged for tuning.</p>
+              </div>
+              <div class="pt-4 mt-5 border-t border-linen-200">
+                <a href="https://github.com/ronisaguey-ux/safety-condom" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline">View on GitHub</a>
+              </div>
+            </div>
+          <!-- anti-spiral.js -->
+          <div class="bg-linen-50 rounded-2xl border border-linen-300 p-6 sm:p-7 flex flex-col justify-between hover:shadow-warm-md transition-all">
+            <div>
+              <div class="flex items-center space-x-3.5 mb-4">
+                <div class="w-12 h-12 flex items-center justify-center text-marine flex-shrink-0">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M18.364 18.364A9 9 0 005.636 5.636m12.728 12.728A9 9 0 015.636 5.636m12.728 12.728L5.636 5.636"/></svg>
+                </div>
+                <div>
+                  <h3 class="font-serif text-xl font-semibold text-ink">spiral-condom</h3>
+                  <span class="text-xs text-ink-muted">Loop Abort Plugin</span>
+                </div>
+              </div>
+                <p class="text-sm text-ink-muted leading-relaxed mt-2">
+                Streaming reasoning loop detector: intercepts repetitive model generation in real-time, aborts looping turns within hundreds of characters rather than tens of thousands, and preserves normal code and logs.
+                </p>
+            </div>
+            <div class="pt-4 border-t border-linen-200">
+              <a href="https://github.com/ronisaguey-ux/spiral-condom" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline flex items-center">
+                View on GitHub
+              </a>
+            </div>
+          </div>
+          <!-- wake-condom -->
+          <div class="bg-linen-50 rounded-2xl border border-linen-300 p-6 sm:p-7 flex flex-col justify-between hover:shadow-warm-md transition-all">
+            <div>
+              <div class="flex items-center space-x-3.5 mb-4">
+                <div class="w-12 h-12 flex items-center justify-center text-marine flex-shrink-0">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 17h5l-1.4-1.4A2 2 0 0118 14.2V11a6 6 0 10-12 0v3.2a2 2 0 01-.6 1.4L4 17h5m6 0a3 3 0 11-6 0"/></svg>
+                </div>
+                <div>
+                  <h3 class="font-serif text-xl font-semibold text-ink">wake-condom</h3>
+                  <span class="text-xs text-ink-muted">Agent Wake Budget</span>
+                </div>
+              </div>
+                <p class="text-sm text-ink-muted leading-relaxed mt-2">
+                Everything that wakes an OpenCode agent — the Telegram wake path, the budget tool, the watchers — in one repo. No wake may exceed 200 tokens, enforced at creation and re-checked before firing, because every wake is a full-context turn paid for in uncached input.
+                </p>
+            </div>
+            <div class="pt-4 border-t border-linen-200">
+              <a href="https://github.com/ronisaguey-ux/wake-condom" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline flex items-center">
+                View on GitHub
+              </a>
+            </div>
+          </div>
+          <!-- dependency-condom -->
+          <div class="bg-linen-50 rounded-2xl border border-linen-300 p-6 sm:p-7 flex flex-col justify-between hover:shadow-warm-md transition-all">
+            <div>
+              <div class="flex items-center space-x-3.5 mb-4">
+                <div class="w-12 h-12 flex items-center justify-center text-marine flex-shrink-0">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"/></svg>
+                </div>
+                <div>
+                  <h3 class="font-serif text-xl font-semibold text-ink">dependency-condom</h3>
+                  <span class="text-xs text-ink-muted">AST Dependency Guard</span>
+                </div>
+              </div>
+                <p class="text-sm text-ink-muted leading-relaxed mt-2">
+                Cached AST dependency graph over configs, units, scripts and web assets in a symlinked hub. Intercepts edits to guarded files before they break a dependent — rust-graph parses, tree-sitter and regex fall back, and dangling references are caught before the change lands.
+                </p>
+            </div>
+            <div class="pt-4 border-t border-linen-200">
+              <a href="https://github.com/ronisaguey-ux/dependency-condom" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline flex items-center">
+                View on GitHub
+              </a>
+            </div>
+          </div>
+          <!-- history-condom -->
+          <div class="bg-linen-50 rounded-2xl border border-linen-300 p-6 sm:p-7 flex flex-col justify-between hover:shadow-warm-md transition-all">
+            <div>
+              <div class="flex items-center space-x-3.5 mb-4">
+                <div class="w-12 h-12 flex items-center justify-center text-marine flex-shrink-0">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z"/></svg>
+                </div>
+                <div>
+                  <h3 class="font-serif text-xl font-semibold text-ink">history-condom</h3>
+                  <span class="text-xs text-ink-muted">Agent History Search Vault</span>
+                </div>
+              </div>
+                <p class="text-sm text-ink-muted leading-relaxed mt-2">
+                Offline semantic-ish search over every OpenCode tool call and Telegram message: SQLite FTS5 with BM25 x recency, redacted on ingest, append-only with comments, exposed as an MCP server. Pure Python stdlib, no API keys, no embeddings.
+                </p>
+            </div>
+            <div class="pt-4 border-t border-linen-200">
+              <a href="https://github.com/ronisaguey-ux/history-condom" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline flex items-center">
+                View on GitHub
+              </a>
+            </div>
+          </div>
+          <!-- context-rot-detector -->
+          <div class="bg-linen-50 rounded-2xl border border-linen-300 p-6 sm:p-7 flex flex-col justify-between hover:shadow-warm-md transition-all">
+            <div>
+              <div class="flex items-center space-x-3.5 mb-4">
+                <div class="w-12 h-12 flex items-center justify-center text-marine flex-shrink-0">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+                </div>
+                <div>
+                  <h3 class="font-serif text-xl font-semibold text-ink">context-condom</h3>
+                  <span class="text-xs text-ink-muted">Real-Time Rot Telemetry</span>
+                </div>
+              </div>
+                <p class="text-sm text-ink-muted leading-relaxed mt-2">
+                Attaches directly to active agent sessions to monitor context degradation across 15 behavioral signals—including instruction amnesia, attention dilution, token bucket exhaustion, and error loops. Calculates the exact mathematical compaction knee to execute context compaction at the optimal window, maximizing cognitive coherence while minimizing token costs.
+                </p>
+            </div>
+            <div class="pt-4 border-t border-linen-200">
+              <a href="https://github.com/ronisaguey-ux/context-condom" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-marine hover:underline flex items-center">
+                View on GitHub
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
